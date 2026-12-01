@@ -51,13 +51,13 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-01T17:23:30\+01:00.
+GitHub metadata checked: 2026-12-01T17:24:14\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#59 · Bump zizmor from 1.32.0 to 1.33.1](<https://github.com/Ise-Tom/Babel/pull/59>)
 
-**In review · Pending merge · CI: in\_progress** · Head d2e2a8a
+**In review · Pending merge · CI: failure** · Head d2e2a8a
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
