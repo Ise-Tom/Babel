@@ -51,9 +51,214 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-11-30T20:31:43\+01:00.
+GitHub metadata checked: 2026-12-01T17:18:22\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#56 · Bump eslint from 10.15.0 to 10.16.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/56>)
+
+**In review · Pending merge · CI: unknown** · Head 2cb3bc4
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [eslint](https://github.com/eslint/eslint) from 10.15.0 to 10.16.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/eslint/eslint/releases">eslint's releases</a>.</em></p>
+    <blockquote>
+    <h2>v10.16.0</h2>
+    <h2>Features</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/7fff57a48b472ca12981997cd57bbb381feb970c"><code>7fff57a</code></a> feat: add suggestions to <code>no-new-native-nonconstructor</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21576">#21576</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/14e35339d568f8ec86ca10f726fc1d8c1b9e5658"><code>14e3533</code></a> feat: suggest comparing with both <code>null</code> and <code>undefined</code> in <code>eqeqeq</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21577">#21577</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/0e2a43144ede45e690732110462ee196b25c46e6"><code>0e2a431</code></a> feat: handle <code>TSImportEqualsDeclaration</code> type imports in <code>no-shadow</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21564">#21564</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/a6b2c6d5c16fe30075f40838e0ef0f9cb34d9f38"><code>a6b2c6d</code></a> feat: add suggestions to <code>no-eq-null</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21512">#21512</a>) (Pixel)</li>
+    </ul>
+    <h2>Bug Fixes</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/0b43c2dcf9081cd43c3924255c5b461c34dfc5c7"><code>0b43c2d</code></a> fix: update dependency <code>@​eslint/config-array</code> to ^0.23.7 (<a href="https://redirect.github.com/eslint/eslint/issues/21598">#21598</a>) (renovate[bot])</li>
+    <li><a href="https://github.com/eslint/eslint/commit/f6928820463d65d48ee09ada432e367f2acd700b"><code>f692882</code></a> fix: handle trailing commas in no-unused-vars suggestions (<a href="https://redirect.github.com/eslint/eslint/issues/21570">#21570</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/622db83a9f9405141a42b7e4e734648cf6e62ec1"><code>622db83</code></a> fix: add <code>ESLint.CalculatedConfig</code> type for <code>calculateConfigForFile()</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21483">#21483</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/0d401e51592f321cbab315a1ed1e9cfeddf17a1f"><code>0d401e5</code></a> fix: handle heritage and qualified types in <code>no-use-before-define</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21536">#21536</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/b377b08f95646ac450551a5b73486ab95b9b09cf"><code>b377b08</code></a> fix: handle circular references when formatting config errors (<a href="https://redirect.github.com/eslint/eslint/issues/21569">#21569</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/48207902fccd37450823b8fd07736d84449ec8e7"><code>4820790</code></a> fix: handle TS assertions on callees in <code>no-invalid-this</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21540">#21540</a>) (Nitin Kumar)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/9fe69d886fbecd2dc41d2a77f5553154660cb231"><code>9fe69d8</code></a> fix: skip type parameters in <code>getOpeningParenOfParams</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21531">#21531</a>) (Lê Văn Xuân Hoàn)</li>
+    </ul>
+    <h2>Documentation</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/1429546afcaae2321cc47df90ba7024958c2d46b"><code>1429546</code></a> docs: fix typo in Node.js API documentation (<a href="https://redirect.github.com/eslint/eslint/issues/21594">#21594</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/85d4d49dad059435f4d497cfbf2360897902e67a"><code>85d4d49</code></a> docs: Update README (GitHub Actions Bot)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/6942d2f326ec0271bf42ebf2d728e5a203b79397"><code>6942d2f</code></a> docs: Add Project Leads description (<a href="https://redirect.github.com/eslint/eslint/issues/21559">#21559</a>) (Nicholas C. Zakas)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/4c76138b507998dff639db8b4db65eac31296c0c"><code>4c76138</code></a> docs: Update README (GitHub Actions Bot)</li>
+    </ul>
+    <h2>Chores</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/42c99292ce3dc1e94c60a2eaa237fe1029351bc3"><code>42c9929</code></a> chore: update github/codeql-action action to v4.39.4 (<a href="https://redirect.github.com/eslint/eslint/issues/21597">#21597</a>) (renovate[bot])</li>
+    <li><a href="https://github.com/eslint/eslint/commit/079529c39f82b920ba0c39d875ffb067d573fc0e"><code>079529c</code></a> test: cover <code>SourceCode#getLoc()</code> and <code>getRange()</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21595">#21595</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/65e8b2fbb0bbf0d46c699d4c427aafda3de2ee0a"><code>65e8b2f</code></a> chore: remove obsolete markdownlint directives (<a href="https://redirect.github.com/eslint/eslint/issues/21588">#21588</a>) (lumir)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/9292b2f2fc42fb3955b4b56a9850837b7241bff6"><code>9292b2f</code></a> chore: use spaces for YAML indentation in .editorconfig (<a href="https://redirect.github.com/eslint/eslint/issues/21591">#21591</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/5716b3fdc07a60f83b4812c4faa745dd05948367"><code>5716b3f</code></a> chore: update ecosystem plugins (<a href="https://redirect.github.com/eslint/eslint/issues/21579">#21579</a>) (ESLint Bot)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/1501e8aca6aa36c913677ad2aec7bbc942da541c"><code>1501e8a</code></a> ci: add <code>@eslint/shell</code> in ecosystem tests and types integration (<a href="https://redirect.github.com/eslint/eslint/issues/21516">#21516</a>) (lumir)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/e0148e30da6662318c5643f2230830af8407b2aa"><code>e0148e3</code></a> chore: update dependency prettier to v3.10.1 (<a href="https://redirect.github.com/eslint/eslint/issues/21571">#21571</a>) (renovate[bot])</li>
+    <li><a href="https://github.com/eslint/eslint/commit/21026992e3520869b31ca4500905665942bb2cf0"><code>2102699</code></a> chore: update dependency prettier to v3.10.0 (<a href="https://redirect.github.com/eslint/eslint/issues/21567">#21567</a>) (renovate[bot])</li>
+    <li><a href="https://github.com/eslint/eslint/commit/494f4e8f4b5f3579db2d4c01a3e61607888d7084"><code>494f4e8</code></a> chore: update ecosystem plugins (<a href="https://redirect.github.com/eslint/eslint/issues/21566">#21566</a>) (ESLint Bot)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/97efadd5eff8e3eb673f8746f7bb3ba2f3941251"><code>97efadd</code></a> ci: bump peter-evans/create-pull-request from 8.1.1 to 8.1.3 (<a href="https://redirect.github.com/eslint/eslint/issues/21551">#21551</a>) (dependabot[bot])</li>
+    </ul>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/e369c141c215a3a2a981bad443c3c0199bc6c0a5"><code>e369c14</code></a> 10.16.0</li>
+    <li><a href="https://github.com/eslint/eslint/commit/65c143d6afdabc25c837d0aac122443853ca299a"><code>65c143d</code></a> Build: changelog update for 10.16.0</li>
+    <li><a href="https://github.com/eslint/eslint/commit/0b43c2dcf9081cd43c3924255c5b461c34dfc5c7"><code>0b43c2d</code></a> fix: update dependency <code>@​eslint/config-array</code> to ^0.23.7 (<a href="https://redirect.github.com/eslint/eslint/issues/21598">#21598</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/42c99292ce3dc1e94c60a2eaa237fe1029351bc3"><code>42c9929</code></a> chore: update github/codeql-action action to v4.39.4 (<a href="https://redirect.github.com/eslint/eslint/issues/21597">#21597</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/079529c39f82b920ba0c39d875ffb067d573fc0e"><code>079529c</code></a> test: cover <code>SourceCode#getLoc()</code> and <code>getRange()</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21595">#21595</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/1429546afcaae2321cc47df90ba7024958c2d46b"><code>1429546</code></a> docs: fix typo in Node.js API documentation (<a href="https://redirect.github.com/eslint/eslint/issues/21594">#21594</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/f6928820463d65d48ee09ada432e367f2acd700b"><code>f692882</code></a> fix: handle trailing commas in no-unused-vars suggestions (<a href="https://redirect.github.com/eslint/eslint/issues/21570">#21570</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/622db83a9f9405141a42b7e4e734648cf6e62ec1"><code>622db83</code></a> fix: add <code>ESLint.CalculatedConfig</code> type for <code>calculateConfigForFile()</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21483">#21483</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/65e8b2fbb0bbf0d46c699d4c427aafda3de2ee0a"><code>65e8b2f</code></a> chore: remove obsolete markdownlint directives (<a href="https://redirect.github.com/eslint/eslint/issues/21588">#21588</a>)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/9292b2f2fc42fb3955b4b56a9850837b7241bff6"><code>9292b2f</code></a> chore: use spaces for YAML indentation in .editorconfig (<a href="https://redirect.github.com/eslint/eslint/issues/21591">#21591</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/eslint/eslint/compare/v10.15.0...v10.16.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=eslint&package-manager=npm_and_yarn&previous-version=10.15.0&new-version=10.16.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#55 · Bump @types/node from 24.19.2 to 24.19.4 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/55>)
+
+**In review · Pending merge · CI: queued** · Head 5e1561d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node) from 24.19.2 to 24.19.4.
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li>See full diff in <a href="https://github.com/DefinitelyTyped/DefinitelyTyped/commits/HEAD/types/node">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@types/node&package-manager=npm_and_yarn&previous-version=24.19.2&new-version=24.19.4)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#54 · Bump postgres from \`ece55f7\` to \`e742a26\` in /experiments/postgres\_store](<https://github.com/Ise-Tom/Babel/pull/54>)
+
+**In review · Pending merge · CI: in\_progress** · Head df82f85
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps postgres from `ece55f7` to `e742a26`.
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=postgres&package-manager=docker&previous-version=18-bookworm&new-version=18-bookworm)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- experiments/postgres\_store/Dockerfile
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 ### [\#50 · Bump ruff from 0.17.5 to 0.17.6](<https://github.com/Ise-Tom/Babel/pull/50>)
 
