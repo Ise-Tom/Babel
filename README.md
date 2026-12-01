@@ -51,13 +51,13 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-01T17:19:42\+01:00.
+GitHub metadata checked: 2026-12-01T17:22:23\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#59 · Bump zizmor from 1.32.0 to 1.33.1](<https://github.com/Ise-Tom/Babel/pull/59>)
 
-**In review · Pending merge · CI: queued** · Head d2e2a8a
+**In review · Pending merge · CI: in\_progress** · Head d2e2a8a
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -253,7 +253,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#58 · Bump @axe-core/playwright from 4.14.0 to 4.14.1 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/58>)
 
-**In review · Pending merge · CI: queued** · Head 8a8323a
+**In review · Pending merge · CI: in\_progress** · Head 8a8323a
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -356,7 +356,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#57 · Bump coverage from 7.17.4 to 7.17.5](<https://github.com/Ise-Tom/Babel/pull/57>)
 
-**In review · Pending merge · CI: queued** · Head 6814334
+**In review · Pending merge · CI: in\_progress** · Head 6814334
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -488,7 +488,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#56 · Bump eslint from 10.15.0 to 10.16.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/56>)
 
-**In review · Pending merge · CI: queued** · Head 2cb3bc4
+**In review · Pending merge · CI: in\_progress** · Head 2cb3bc4
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -648,7 +648,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#54 · Bump postgres from \`ece55f7\` to \`e742a26\` in /experiments/postgres\_store](<https://github.com/Ise-Tom/Babel/pull/54>)
 
-**In review · Pending merge · CI: in\_progress** · Head df82f85
+**In review · Pending merge · CI: failure** · Head df82f85
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
