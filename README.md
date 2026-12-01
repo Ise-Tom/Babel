@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-01T17:22:56\+01:00.
+GitHub metadata checked: 2026-12-01T17:23:30\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -356,7 +356,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#57 · Bump coverage from 7.17.4 to 7.17.5](<https://github.com/Ise-Tom/Babel/pull/57>)
 
-**In review · Pending merge · CI: in\_progress** · Head 6814334
+**In review · Pending merge · CI: failure** · Head 6814334
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -488,7 +488,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#56 · Bump eslint from 10.15.0 to 10.16.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/56>)
 
-**In review · Pending merge · CI: in\_progress** · Head 2cb3bc4
+**In review · Pending merge · CI: failure** · Head 2cb3bc4
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
