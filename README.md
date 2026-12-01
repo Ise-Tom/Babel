@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-01T17:22:23\+01:00.
+GitHub metadata checked: 2026-12-01T17:22:56\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -595,7 +595,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#55 · Bump @types/node from 24.19.2 to 24.19.4 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/55>)
 
-**In review · Pending merge · CI: in\_progress** · Head 5e1561d
+**In review · Pending merge · CI: failure** · Head 5e1561d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
