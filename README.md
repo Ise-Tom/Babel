@@ -51,13 +51,444 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-01T17:18:22\+01:00.
+GitHub metadata checked: 2026-12-01T17:19:42\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
+### [\#59 · Bump zizmor from 1.32.0 to 1.33.1](<https://github.com/Ise-Tom/Babel/pull/59>)
+
+**In review · Pending merge · CI: queued** · Head d2e2a8a
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [zizmor](https://github.com/zizmorcore/zizmor) from 1.32.0 to 1.33.1.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/zizmorcore/zizmor/releases">zizmor's releases</a>.</em></p>
+    <blockquote>
+    <h2>v1.33.1</h2>
+    <p><a href="https://github.com/sponsors/woodruffw/">Sponsorship is appreciated!</a></p>
+    <h2>Bug Fixes 🐛<a href="https://docs.zizmor.sh/release-notes/#bug-fixes">🔗</a></h2>
+    <ul>
+    <li>Fixed a bug where zizmor would fail to audit inputs containing a services: clause where the body is an expression (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2579">#2579</a>)</li>
+    </ul>
+    <h2>v1.33.0</h2>
+    <p><a href="https://github.com/sponsors/woodruffw/">Sponsorship is appreciated!</a></p>
+    <h2>New Features 🌈<a href="https://docs.zizmor.sh/release-notes/#new-features">🔗</a></h2>
+    <ul>
+    <li>New audit: <a href="https://docs.zizmor.sh/audits/#dangerous-checkout">dangerous-checkout</a> detects dangerous Git checkout patterns. The initial version of this audit is limited to <a href="https://github.com/actions/checkout">actions/checkout</a> (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2532">#2532</a>)</li>
+    </ul>
+    <h2>Enhancements 🌱<a href="https://docs.zizmor.sh/release-notes/#enhancements">🔗</a></h2>
+    <ul>
+    <li>
+    <p>The <a href="https://docs.zizmor.sh/audits/#impostor-commit">impostor-commit</a> audit is now aware of workflow lockfiles (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2534">#2534</a>)</p>
+    </li>
+    <li>
+    <p>The <a href="https://docs.zizmor.sh/audits/#ref-confusion">ref-confusion</a> audit is now aware of workflow lockfiles (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2536">#2536</a>)</p>
+    </li>
+    <li>
+    <p>Recommend gh release download as a replacement for <a href="https://github.com/robinraju/release-downloader">robinraju/release-downloader</a> in <a href="https://docs.zizmor.sh/audits/#superfluous-actions">superfluous-actions</a> (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2552">#2552</a>)</p>
+    </li>
+    <li>
+    <p>The <a href="https://docs.zizmor.sh/audits/#self-hosted-runner">self-hosted-runner</a> audit is now aware of xcode-27 Github runners (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2546">#2546</a>)</p>
+    </li>
+    <li>
+    <p>apm is now recognized as a package-ecosystem in dependabot.yml (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2544">#2544</a>)</p>
+    </li>
+    <li>
+    <p>The <a href="https://docs.zizmor.sh/audits/#dependabot-cooldown">dependabot-cooldown</a> audit now supports the semver-{major,minor,patch}-days cooldown settings (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2544">#2544</a>)</p>
+    </li>
+    </ul>
+    <h2>Bug Fixes 🐛<a href="https://docs.zizmor.sh/release-notes/#bug-fixes">🔗</a></h2>
+    <ul>
+    <li>
+    <p>LSP: Fixed a bug where findings that should have been suppressed when a workflow lockfile is present were still presented (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2520">#2520</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where zizmor would fail to audit workflow inputs containing a bare i.e. null inputs: (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2527">#2527</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where zizmor would crash on some YAML inputs containing anchors mixed with comments (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2522">#2522</a>)</p>
+    <p>Many thanks to <a href="https://github.com/DarkaMaul"><code>@​DarkaMaul</code></a> for implementing this fix!</p>
+    </li>
+    <li>
+    <p>Fixed a bug where the <a href="https://docs.zizmor.sh/audits/#undocumented-permissions">undocumented-permissions</a> audit would incorrectly flag a none permission as requiring an explanatory comment (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2530">#2530</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where zizmor would crash on workflow lockfiles that lack a dependencies key (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2543">#2543</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where the <a href="https://docs.zizmor.sh/audits/#dependabot-cooldown">dependabot-cooldown</a> audit would fail to audit some update stanzas (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2544">#2544</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where zizmor would crash on pre-commit inputs containing valid SCP-style Git repository references (e.g. <a href="mailto:git@github.com">git@github.com</a>:org/repo) (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2553">#2553</a>)</p>
+    </li>
+    </ul>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/zizmorcore/zizmor/blob/main/docs/release-notes.md">zizmor's changelog</a>.</em></p>
+    <blockquote>
+    <h2>1.33.1</h2>
+    <h3>Bug Fixes 🐛</h3>
+    <ul>
+    <li>Fixed a bug where <code>zizmor</code> would fail to audit inputs containing
+    a <code>#!yaml services:</code> clause where the body is an expression
+    (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2579">#2579</a>)</li>
+    </ul>
+    <h2>1.33.0</h2>
+    <h3>New Features 🌈</h3>
+    <ul>
+    <li><strong>New audit</strong>: [dangerous-checkout] detects dangerous Git checkout
+    patterns. The initial version of this audit is limited to
+    <code>@​actions/checkout</code> (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2532">#2532</a>)</li>
+    </ul>
+    <h3>Enhancements 🌱</h3>
+    <ul>
+    <li>
+    <p>The [impostor-commit] audit is now aware of workflow lockfiles (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2534">#2534</a>)</p>
+    </li>
+    <li>
+    <p>The [ref-confusion] audit is now aware of workflow lockfiles (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2536">#2536</a>)</p>
+    </li>
+    <li>
+    <p>Recommend <code>gh release download</code> as a replacement for <code>@​robinraju/release-downloader</code>
+    in [superfluous-actions] (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2552">#2552</a>)</p>
+    </li>
+    <li>
+    <p>The [self-hosted-runner] audit is now aware of <code>xcode-27</code> Github runners (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2546">#2546</a>)</p>
+    </li>
+    <li>
+    <p><code>apm</code> is now recognized as a <code>package-ecosystem</code> in <code>dependabot.yml</code> (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2544">#2544</a>)</p>
+    </li>
+    <li>
+    <p>The [dependabot-cooldown] audit now supports the <code>semver-{major,minor,patch}-days</code>
+    cooldown settings (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2544">#2544</a>)</p>
+    </li>
+    </ul>
+    <h3>Bug Fixes 🐛</h3>
+    <ul>
+    <li>
+    <p>LSP: Fixed a bug where findings that should have been suppressed
+    when a workflow lockfile is present were still presented (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2520">#2520</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where <code>zizmor</code> would fail to audit workflow inputs
+    containing a bare i.e. null <code>#!yaml inputs:</code> (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2527">#2527</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where <code>zizmor</code> would crash on some YAML inputs containing
+    anchors mixed with comments (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2522">#2522</a>)</p>
+    <p>Many thanks to <a href="https://github.com/DarkaMaul"><code>@​DarkaMaul</code></a> for implementing this fix!</p>
+    </li>
+    <li>
+    <p>Fixed a bug where the [undocumented-permissions] audit would
+    incorrectly flag a <code>none</code> permission as requiring an explanatory
+    comment (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2530">#2530</a>)</p>
+    </li>
+    <li>
+    <p>Fixed a bug where <code>zizmor</code> would crash on workflow lockfiles that</p>
+    </li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/0af0be985a4cae71ecfaa64ef574a94b35dc722a"><code>0af0be9</code></a> zizmor 1.33.1 (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2580">#2580</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/26f7e96336c9d1ec0381f5e5add2eb1610a33dca"><code>26f7e96</code></a> Handle fully indirect services (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2579">#2579</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/1a4ff21481c49bea9bd70a9aa3eeef41b357477f"><code>1a4ff21</code></a> Fix doc link (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2573">#2573</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/5ed465c4ef2ae43a7297b309da3376f074be2931"><code>5ed465c</code></a> zizmor 1.33.0 (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2572">#2572</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/ea9853c92ec90dde4015cf3c9d1dda6ae4cacc30"><code>ea9853c</code></a> Handle local paths in pre-commit configs (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2571">#2571</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/22b14419e0a7cfc0a46e0031fd5a70f326e8def9"><code>22b1441</code></a> Update sponsors (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2570">#2570</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/7d0f219e13696b02e593f9544ffd620fcd97741f"><code>7d0f219</code></a> [BOT] update CodeQL injection sinks from GitHub (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2566">#2566</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/bc63acf32f00f80885e7f2fe8e9a06875b440cbd"><code>bc63acf</code></a> chore(deps): bump the cargo group with 3 updates (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2563">#2563</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/e4cf07f49b5528b992227a25dc2db636c4ce51ca"><code>e4cf07f</code></a> [BOT] update JSON schemas from SchemaStore (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2567">#2567</a>)</li>
+    <li><a href="https://github.com/zizmorcore/zizmor/commit/7f58b15f99544d2e0397198896facab358ba1b3f"><code>7f58b15</code></a> chore(deps): bump the github-actions group with 4 updates (<a href="https://redirect.github.com/zizmorcore/zizmor/issues/2562">#2562</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/zizmorcore/zizmor/compare/v1.32.0...v1.33.1">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=zizmor&package-manager=pip&previous-version=1.32.0&new-version=1.33.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#58 · Bump @axe-core/playwright from 4.14.0 to 4.14.1 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/58>)
+
+**In review · Pending merge · CI: queued** · Head 8a8323a
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@axe-core/playwright](https://github.com/dequelabs/axe-core-npm) from 4.14.0 to 4.14.1.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/dequelabs/axe-core-npm/releases">@​axe-core/playwright's releases</a>.</em></p>
+    <blockquote>
+    <h2>Release 4.14.1</h2>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>docs: document the issue-reference footer format by <a href="https://github.com/scottmries"><code>@​scottmries</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1455">dequelabs/axe-core-npm#1455</a></li>
+    <li>fix(cli): restore bin paths and lint published package tarballs by <a href="https://github.com/Garbee"><code>@​Garbee</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1467">dequelabs/axe-core-npm#1467</a></li>
+    <li>chore: bump pnpm/action-setup from 6.0.10 to 6.1.0 in the gha-low-risk group by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1444">dequelabs/axe-core-npm#1444</a></li>
+    <li>chore: bump chromedriver from 152.0.1 to 154.0.0 in the browser-drivers group across 1 directory by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1452">dequelabs/axe-core-npm#1452</a></li>
+    <li>chore: bump dequelabs/axe-api-team-public/.github/actions/create-update-axe-core-pull-request-v1 from 272a2eb86605251b73995fb158f30c3641e75593 to 71facf49128c13839aec7cffafa0d38e2f8c24c5 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1445">dequelabs/axe-core-npm#1445</a></li>
+    <li>chore: bump <code>@​babel/preset-env</code> from 7.29.7 to 8.0.6 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1454">dequelabs/axe-core-npm#1454</a></li>
+    <li>chore: dedupe playwright-core and keep npm-low-risk out of named dependabot groups by <a href="https://github.com/Garbee"><code>@​Garbee</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1472">dequelabs/axe-core-npm#1472</a></li>
+    <li>chore: bump mocha from 11.8.0 to 12.0.3 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1477">dequelabs/axe-core-npm#1477</a></li>
+    <li>chore: bump pnpm/action-setup from 6.0.10 to 6.1.0 in the gha-low-risk group by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1473">dequelabs/axe-core-npm#1473</a></li>
+    <li>chore: bump dequelabs/axe-api-team-public/.github/actions/create-update-axe-core-pull-request-v1 from 71facf49128c13839aec7cffafa0d38e2f8c24c5 to 3dbd971c13348c1c64560484b61cd5e054ac2577 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1474">dequelabs/axe-core-npm#1474</a></li>
+    <li>chore: bump <code>@​babel/core</code> from 7.29.7 to 8.0.6 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1476">dequelabs/axe-core-npm#1476</a></li>
+    <li>chore: bump dotenv from 17.4.2 to 18.0.5 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1475">dequelabs/axe-core-npm#1475</a></li>
+    <li>chore: merge master into develop by <a href="https://github.com/Garbee"><code>@​Garbee</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1482">dequelabs/axe-core-npm#1482</a></li>
+    <li>ci: create GitHub release with a PAT in a separate job by <a href="https://github.com/Garbee"><code>@​Garbee</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1484">dequelabs/axe-core-npm#1484</a></li>
+    <li>fix: respect iframes: false when finding frames to test by <a href="https://github.com/scottmries"><code>@​scottmries</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1485">dequelabs/axe-core-npm#1485</a></li>
+    <li>fix: skip frames that cannot run scripts instead of hanging by <a href="https://github.com/scottmries"><code>@​scottmries</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1478">dequelabs/axe-core-npm#1478</a></li>
+    <li>chore: bump undici from 6.28.0 to 6.29.1 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1490">dequelabs/axe-core-npm#1490</a></li>
+    <li>chore: bump the npm-low-risk group with 9 updates by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1501">dequelabs/axe-core-npm#1501</a></li>
+    <li>chore: bump dequelabs/axe-api-team-public/.github/actions/create-update-axe-core-pull-request-v1 from 3dbd971c13348c1c64560484b61cd5e054ac2577 to 1e4df60917cf5286eb32debfad0fe05757fbf266 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1493">dequelabs/axe-core-npm#1493</a></li>
+    <li>chore: bump actions/setup-node from 7.0.0 to 7.1.0 in the gha-low-risk group by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1492">dequelabs/axe-core-npm#1492</a></li>
+    <li>chore: bump body-parser from 2.3.0 to 2.4.0 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a>[bot] in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1491">dequelabs/axe-core-npm#1491</a></li>
+    <li>fix: update axe-core to v4.14.1 by <a href="https://github.com/axe-core"><code>@​axe-core</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1509">dequelabs/axe-core-npm#1509</a></li>
+    <li>chore: RC v4.14.1 by <a href="https://github.com/attest-team-ci"><code>@​attest-team-ci</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1510">dequelabs/axe-core-npm#1510</a></li>
+    <li>chore: release v4.14.1 by <a href="https://github.com/axe-core"><code>@​axe-core</code></a> in <a href="https://redirect.github.com/dequelabs/axe-core-npm/pull/1512">dequelabs/axe-core-npm#1512</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/dequelabs/axe-core-npm/compare/v4.14.0...v4.14.1">https://github.com/dequelabs/axe-core-npm/compare/v4.14.0...v4.14.1</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/dequelabs/axe-core-npm/blob/develop/CHANGELOG.md">@​axe-core/playwright's changelog</a>.</em></p>
+    <blockquote>
+    <h2><a href="https://github.com/dequelabs/axe-core-npm/compare/v4.14.0...v4.14.1">4.14.1</a> (2026-11-19)</h2>
+    <h3>Bug Fixes</h3>
+    <ul>
+    <li><strong>cli:</strong> restore bin paths and lint published package tarballs (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1467">#1467</a>) (<a href="https://github.com/dequelabs/axe-core-npm/commit/839553f276f251051509229146d6339a2a232214">839553f</a>), closes <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1430">#1430</a> <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1430">#1430</a> <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1465">#1465</a></li>
+    <li>respect iframes: false when finding frames to test (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1485">#1485</a>) (<a href="https://github.com/dequelabs/axe-core-npm/commit/910faef981c8be117137fe866d756091da85c85f">910faef</a>), closes <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1483">#1483</a></li>
+    <li>skip frames that cannot run scripts instead of hanging (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1478">#1478</a>) (<a href="https://github.com/dequelabs/axe-core-npm/commit/794589bda678dcc8d7d9d4246240f5d816e5613c">794589b</a>), closes <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1469">#1469</a></li>
+    <li>update axe-core to v4.14.1 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1509">#1509</a>) (<a href="https://github.com/dequelabs/axe-core-npm/commit/826915ad803d569f51fb754bb0597a00b23ac8ea">826915a</a>), closes <a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1508">#1508</a></li>
+    </ul>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/722c21c130c574ad0aa52b27dc8eef12f03c89cd"><code>722c21c</code></a> chore: release v4.14.1 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1512">#1512</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/018a230c0ff9910bb3dcb29f190e67f832802434"><code>018a230</code></a> chore: RC v4.14.1 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1510">#1510</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/bb557989196eb776d97a5b64306dd87ab8d2c841"><code>bb55798</code></a> chore: RC v4.14.1</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/826915ad803d569f51fb754bb0597a00b23ac8ea"><code>826915a</code></a> fix: update axe-core to v4.14.1 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1509">#1509</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/b75ee10fbf7e989306ce11b3c73059ed3c9eec27"><code>b75ee10</code></a> chore: bump body-parser from 2.3.0 to 2.4.0 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1491">#1491</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/b609be230bd2c4e7dbebf809d501c12faaea1dee"><code>b609be2</code></a> chore: bump actions/setup-node from 7.0.0 to 7.1.0 in the gha-low-risk group ...</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/d2a269c4d1979a4cd74adee511ddd50123564446"><code>d2a269c</code></a> chore: bump dequelabs/axe-api-team-public/.github/actions/create-update-axe-c...</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/31ef25ed90765fc404a2f181120ada31471d8f18"><code>31ef25e</code></a> chore: bump the npm-low-risk group with 9 updates (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1501">#1501</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/e9cf392f1fd2715fe9d431a2ecf6b21354541cdc"><code>e9cf392</code></a> chore: bump undici from 6.28.0 to 6.29.1 (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1490">#1490</a>)</li>
+    <li><a href="https://github.com/dequelabs/axe-core-npm/commit/794589bda678dcc8d7d9d4246240f5d816e5613c"><code>794589b</code></a> fix: skip frames that cannot run scripts instead of hanging (<a href="https://redirect.github.com/dequelabs/axe-core-npm/issues/1478">#1478</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/dequelabs/axe-core-npm/compare/v4.14.0...v4.14.1">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@axe-core/playwright&package-manager=npm_and_yarn&previous-version=4.14.0&new-version=4.14.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger 
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#57 · Bump coverage from 7.17.4 to 7.17.5](<https://github.com/Ise-Tom/Babel/pull/57>)
+
+**In review · Pending merge · CI: queued** · Head 6814334
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [coverage](https://github.com/coveragepy/coveragepy) from 7.17.4 to 7.17.5.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/releases">coverage's releases</a>.</em></p>
+    <blockquote>
+    <h2>7.17.5</h2>
+    <h2>Version 7.17.5 — 2026-11-23</h2>
+    <ul>
+    <li>Fix: the reporting commands (<code>report</code>, <code>html</code>, <code>xml</code>, <code>json</code>, <code>lcov</code>, and <code>annotate</code>) used to put the current directory first on <code>sys.path</code>, to let plugins import local files. Now the current directory is added only if plugins are configured, and at the end of <code>sys.path</code>, so local files can’t replace other modules.</li>
+    <li>Fix: local plugins interfered with <code>erase</code> and <code>combine</code> as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">issue 1726</a> and <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1979">issue 1979</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2253">pull 2253</a>).</li>
+    <li>Fix: with the sysmon core on Python 3.14, starting and stopping a second Coverage object stopped the first one from measuring code it had already run. Closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">issue 2302</a>.</li>
+    <li>Fix: combining data files failed with “Conflicting file tracer name” when one data file only listed a file without measuring it (as unexecuted source files are) and another measured the same file with a plugin. This happened in pytest-cov’s distributed testing. Now a file with no measurements doesn’t conflict with a plugin’s measurements. Fixes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2358">issue 2358</a>.</li>
+    <li>Fix: saving data while another thread started measuring a new file handled by a plugin could fail with “dictionary changed size during iteration”. Fixed in <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2382">pull 2382</a>.</li>
+    <li>Fix: a keyboard interrupt at just the wrong moment could leave a lock locked and prevent saving data, as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2383">issue 2383</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2396">pull 2396</a>).</li>
+    </ul>
+    <p>:arrow_right:  PyPI page: <a href="https://pypi.org/project/coverage/7.17.5">coverage 7.17.5</a>.
+    :arrow_right:  To install: <code>python3 -m pip install coverage==7.17.5</code></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/blob/main/CHANGES.rst">coverage's changelog</a>.</em></p>
+    <blockquote>
+    <h2>Version 7.17.5 — 2026-11-23</h2>
+    <ul>
+    <li>
+    <p>Fix: the reporting commands (<code>report</code>, <code>html</code>, <code>xml</code>, <code>json</code>,
+    <code>lcov</code>, and <code>annotate</code>) used to put the current directory first on
+    <code>sys.path</code>, to let plugins import local files.  Now the current directory
+    is added only if plugins are configured, and at the end of <code>sys.path</code>, so
+    local files can't replace other modules.</p>
+    </li>
+    <li>
+    <p>Fix: local plugins interfered with <code>erase</code> and <code>combine</code> as reported in
+    <code>issue 1726</code>_ and <code>issue 1979</code><em>. This is now fixed (<code>pull 2253</code></em>).</p>
+    </li>
+    <li>
+    <p>Fix: with the sysmon core on Python 3.14, starting and stopping a second
+    Coverage object stopped the first one from measuring code it had already
+    run. Closes <code>issue 2302</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: combining data files failed with &quot;Conflicting file tracer name&quot; when
+    one data file only listed a file without measuring it (as unexecuted source
+    files are) and another measured the same file with a plugin. This happened
+    in pytest-cov's distributed testing.  Now a file with no measurements doesn't
+    conflict with a plugin's measurements.  Fixes <code>issue 2358</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: saving data while another thread started measuring a new file handled
+    by a plugin could fail with &quot;dictionary changed size during iteration&quot;.
+    Fixed in <code>pull 2382</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: a keyboard interrupt at just the wrong moment could leave a lock locked
+    and prevent saving data, as reported in <code>issue 2383</code><em>. This is now fixed
+    (<code>pull 2396</code></em>).</p>
+    </li>
+    </ul>
+    <p>.. _issue 1726: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">coveragepy/coveragepy#1726</a>
+    .. _issue 1979: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1979">coveragepy/coveragepy#1979</a>
+    .. _pull 2253: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2253">coveragepy/coveragepy#2253</a>
+    .. _issue 2302: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">coveragepy/coveragepy#2302</a>
+    .. _issue 2358: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2358">coveragepy/coveragepy#2358</a>
+    .. _pull 2382: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2382">coveragepy/coveragepy#2382</a>
+    .. _issue 2383: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2383">coveragepy/coveragepy#2383</a>
+    .. _pull 2396: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2396">coveragepy/coveragepy#2396</a></p>
+    <p>.. _changelog-7.17.4:</p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/f1a83cfad76a17d72b0fc44d46815ae96ac3ebf6"><code>f1a83cf</code></a> docs: sample HTML for 7.17.5</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/fb2a44710c2c452d60ae0eef3cb145bceabd4dbd"><code>fb2a447</code></a> docs: prep for 7.17.5</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/bde95fa6b438365125bda5a300020305c09833bd"><code>bde95fa</code></a> fix: prevent a metacov deadlock</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/0d6501edfb1e809aa8b39a49a23c6faaa22f207f"><code>0d6501e</code></a> ci: always measure metacov in the testsuite, drop metacov as separate jobs</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/bc42cc34c6cfb9ef78d4a46cd0ab4d5746a58aa1"><code>bc42cc3</code></a> Fix: local plugins are importable for erase and combine <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">#1726</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2253">#2253</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/2e689bacb9c35c85c266c0852f7e1cbe505c4ac0"><code>2e689ba</code></a> fix: plugins should have the current dir at the end of sys.path</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/f521f630a85b28ef89129b0104496bc0d5f658c6"><code>f521f63</code></a> build: misc action cleanups</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/e3e2646068b4743eddb010cb9af7e8f94de8ef3d"><code>e3e2646</code></a> build: a final step in coverage.yml to require</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/ae0735c6048b41f419ee35b23051e563c31101ad"><code>ae0735c</code></a> fix: keep measuring seen code after a nested sysmon Coverage stops <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">#2302</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2410">#2410</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/a538aa9f34e3a94ba504505c70c0256974086102"><code>a538aa9</code></a> test: replace two slow tests with a focused mocking test</li>
+    <li>Additional commits viewable in <a href="https://github.com/coveragepy/coveragepy/compare/7.17.4...7.17.5">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=coverage&package-manager=pip&previous-version=7.17.4&new-version=7.17.5)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
 ### [\#56 · Bump eslint from 10.15.0 to 10.16.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/56>)
 
-**In review · Pending merge · CI: unknown** · Head 2cb3bc4
+**In review · Pending merge · CI: queued** · Head 2cb3bc4
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -164,7 +595,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#55 · Bump @types/node from 24.19.2 to 24.19.4 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/55>)
 
-**In review · Pending merge · CI: queued** · Head 5e1561d
+**In review · Pending merge · CI: in\_progress** · Head 5e1561d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
