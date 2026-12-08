@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-08T16:52:00\+01:00.
+GitHub metadata checked: 2026-12-08T16:52:41\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -204,7 +204,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#65 · Bump coverage from 7.17.4 to 7.18.0](<https://github.com/Ise-Tom/Babel/pull/65>)
 
-**In review · Pending merge · CI: queued** · Head 4e03f8d
+**In review · Pending merge · CI: failure** · Head 4e03f8d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -486,7 +486,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#62 · Bump globals from 17.14.0 to 17.15.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/62>)
 
-**In review · Pending merge · CI: in\_progress** · Head be6c67d
+**In review · Pending merge · CI: failure** · Head be6c67d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
