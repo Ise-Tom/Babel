@@ -51,13 +51,13 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-08T16:49:00\+01:00.
+GitHub metadata checked: 2026-12-08T16:50:13\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#67 · Bump tokio-postgres from 0.7.18 to 0.7.19](<https://github.com/Ise-Tom/Babel/pull/67>)
 
-**In review · Pending merge · CI: unknown** · Head 9b7b91d
+**In review · Pending merge · CI: in\_progress** · Head 9b7b91d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -141,7 +141,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#66 · Bump rustls from 0.23.46 to 0.23.48](<https://github.com/Ise-Tom/Babel/pull/66>)
 
-**In review · Pending merge · CI: queued** · Head b43240b
+**In review · Pending merge · CI: in\_progress** · Head b43240b
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -204,7 +204,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#65 · Bump coverage from 7.17.4 to 7.18.0](<https://github.com/Ise-Tom/Babel/pull/65>)
 
-**In review · Pending merge · CI: queued** · Head 4e03f8d
+**In review · Pending merge · CI: in\_progress** · Head 4e03f8d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -347,7 +347,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#64 · Bump rcgen from 0.14.10 to 0.14.11](<https://github.com/Ise-Tom/Babel/pull/64>)
 
-**In review · Pending merge · CI: queued** · Head 3244058
+**In review · Pending merge · CI: in\_progress** · Head 3244058
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -420,7 +420,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#63 · Bump @playwright/test from 1.65.1 to 1.65.2 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/63>)
 
-**In review · Pending merge · CI: queued** · Head 554672e
+**In review · Pending merge · CI: in\_progress** · Head 554672e
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -553,7 +553,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#61 · Bump rcgen from 0.14.10 to 0.14.11 in /fuzz](<https://github.com/Ise-Tom/Babel/pull/61>)
 
-**In review · Pending merge · CI: queued** · Head 8ff5ca4
+**In review · Pending merge · CI: failure** · Head 8ff5ca4
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -626,7 +626,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#60 · Bump actions/setup-node from 7.1.0 to 7.2.0](<https://github.com/Ise-Tom/Babel/pull/60>)
 
-**In review · Pending merge · CI: in\_progress** · Head 2b8ecd2
+**In review · Pending merge · CI: failure** · Head 2b8ecd2
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
