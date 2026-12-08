@@ -51,9 +51,578 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-07T20:56:22\+01:00.
+GitHub metadata checked: 2026-12-08T16:45:03\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#66 · Bump rustls from 0.23.46 to 0.23.48](<https://github.com/Ise-Tom/Babel/pull/66>)
+
+**In review · Pending merge · CI: unknown** · Head b43240b
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rustls](https://github.com/rustls/rustls) from 0.23.46 to 0.23.48.
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rustls/commit/caa8b108a545eebbb9e7425a501660f464389a82"><code>caa8b10</code></a> Prefer P-384 for classical key exchange</li>
+    <li><a href="https://github.com/rustls/rustls/commit/6d36312ee2bc07e8da9bcd3ffd04f9fc547f66a4"><code>6d36312</code></a> bogo: insulate from default KX order</li>
+    <li><a href="https://github.com/rustls/rustls/commit/44b9dc659e924252a9a2b8174e78a1d017da30ac"><code>44b9dc6</code></a> bogo: respect specified <code>-curves</code> order</li>
+    <li><a href="https://github.com/rustls/rustls/commit/c1bd57c5a98fa31190d67ee44a68e63fee91c9f6"><code>c1bd57c</code></a> client: extract ClientConfig::check_quic() method</li>
+    <li><a href="https://github.com/rustls/rustls/commit/1dfb3f14f6b139e194a963dc71a688bcc364ff7d"><code>1dfb3f1</code></a> server: yield initial cipher suite from ServerConfig::quic_initial_suite()</li>
+    <li><a href="https://github.com/rustls/rustls/commit/f471aae438bd9b6bdec431c26cfcb0201568935a"><code>f471aae</code></a> crypto: extract quic_initial() logic from ServerConfig</li>
+    <li><a href="https://github.com/rustls/rustls/commit/c6ce50ff9aa9ea06fb539530ec61946243711230"><code>c6ce50f</code></a> Deprecate the ring default provider</li>
+    <li><a href="https://github.com/rustls/rustls/commit/b2eec462b7381d232f9f81af98c457abd563a7cd"><code>b2eec46</code></a> Replace ring usage with aws-lc-rs where possible</li>
+    <li><a href="https://github.com/rustls/rustls/commit/ecd6fa213bbe7530d7226479c66715da105b5cf7"><code>ecd6fa2</code></a> Bump version to 0.23.48</li>
+    <li><a href="https://github.com/rustls/rustls/commit/a509da2e1e95441ae085e4ef7ae144d956116201"><code>a509da2</code></a> Always prefer post-quantum key exchange</li>
+    <li>Additional commits viewable in <a href="https://github.com/rustls/rustls/compare/v/0.23.46...v/0.23.48">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rustls&package-manager=cargo&previous-version=0.23.46&new-version=0.23.48)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-tls-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#65 · Bump coverage from 7.17.4 to 7.18.0](<https://github.com/Ise-Tom/Babel/pull/65>)
+
+**In review · Pending merge · CI: unknown** · Head 4e03f8d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [coverage](https://github.com/coveragepy/coveragepy) from 7.17.4 to 7.18.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/releases">coverage's releases</a>.</em></p>
+    <blockquote>
+    <h2>7.18.0</h2>
+    <h2>Version 7.18.0 — 2026-11-29</h2>
+    <ul>
+    <li>Feature: <code>[run] source</code> (and <code>--source</code>) entries can now be glob patterns, for example <code>packages/*/src</code>. A pattern is expanded to the directories it matches when measurement starts, so monorepo packages are measured, and their un-executed files reported, without listing each one. A pattern that matches nothing issues a warning. Closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2400">issue 2400</a>.</li>
+    <li>Feature: two new methods for plug-ins to use in their test suites, as requested in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/920">issue 920</a>. The <a href="https://coverage.readthedocs.io/en/latest/api_coverage.html#coverage.Coverage.get_plugins">Coverage.get_plugins()</a> method returns the currently registered plug-ins, including disabled ones. The <a href="https://coverage.readthedocs.io/en/latest/api_plugin.html#coverage.CoveragePlugin.is_enabled">CoveragePlugin.is_enabled()</a> method reports their current enabled state.</li>
+    <li>Fix: <code>lcov</code> output now marks functions as starting on the first non-signature line, fixing errors about “inconsistent” tracefiles during combination. Closed <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2394">issue 2394</a>.</li>
+    <li>Fix: XML and LCOV reports now honor the report context filter when calculating coverage.</li>
+    <li>Fix: when two source roots each contained a package with the same name, the XML report kept only one of the same-named files while still counting the lines of both, so <code>lines-valid</code> disagreed with the <code>&lt;line&gt;</code> elements in the document. Closes <a href="https://redirect.github.com/nedbat/coveragepy/issues/1291">issue 1291</a>.</li>
+    <li>Fix: with <code>[html] show_contexts</code> enabled, re-running the HTML report kept pages whose lines were unchanged, even when the contexts were different, so they showed stale contexts. Closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2372">issue 2372</a>.</li>
+    <li>Fix: with the C tracer and branch coverage, an error while starting to trace a function call (for example, <code>RecursionError</code> from <code>should_trace</code> when a new file is entered near the recursion limit) left the previous call’s file in place. If the exception was caught, the function’s return recorded arcs in that other file, which could report lines as executed that never ran. Now a call that fails to start records nothing, closing <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2385">issue 2385</a>.</li>
+    <li>Fix: missing branch explanations for exits from a <code>finally</code> clause could incorrectly say a condition was always true, even when it was false while an exception or return was pending. These explanations now describe the missing jump without attributing it solely to the condition. Fixes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/867">issue 867</a>.</li>
+    <li>Fix: if a directory for the data file or a report couldn’t be created, the error was a raw traceback. Now the error message names the file that was being written.</li>
+    <li>Perf: line coverage reports are faster when many measurement contexts cover the same file.</li>
+    </ul>
+    <p>:arrow_right:  PyPI page: <a href="https://pypi.org/project/coverage/7.18.0">coverage 7.18.0</a>.
+    :arrow_right:  To install: <code>python3 -m pip install coverage==7.18.0</code></p>
+    <h2>7.17.5</h2>
+    <h2>Version 7.17.5 — 2026-11-23</h2>
+    <ul>
+    <li>Fix: the reporting commands (<code>report</code>, <code>html</code>, <code>xml</code>, <code>json</code>, <code>lcov</code>, and <code>annotate</code>) used to put the current directory first on <code>sys.path</code>, to let plugins import local files. Now the current directory is added only if plugins are configured, and at the end of <code>sys.path</code>, so local files can’t replace other modules.</li>
+    <li>Fix: local plugins interfered with <code>erase</code> and <code>combine</code> as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">issue 1726</a> and <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1979">issue 1979</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2253">pull 2253</a>).</li>
+    <li>Fix: with the sysmon core on Python 3.14, starting and stopping a second Coverage object stopped the first one from measuring code it had already run. Closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">issue 2302</a>.</li>
+    <li>Fix: combining data files failed with “Conflicting file tracer name” when one data file only listed a file without measuring it (as unexecuted source files are) and another measured the same file with a plugin. This happened in pytest-cov’s distributed testing. Now a file with no measurements doesn’t conflict with a plugin’s measurements. Fixes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2358">issue 2358</a>.</li>
+    <li>Fix: saving data while another thread started measuring a new file handled by a plugin could fail with “dictionary changed size during iteration”. Fixed in <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2382">pull 2382</a>.</li>
+    <li>Fix: a keyboard interrupt at just the wrong moment could leave a lock locked and prevent saving data, as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2383">issue 2383</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2396">pull 2396</a>).</li>
+    </ul>
+    <p>:arrow_right:  PyPI page: <a href="https://pypi.org/project/coverage/7.17.5">coverage 7.17.5</a>.
+    :arrow_right:  To install: <code>python3 -m pip install coverage==7.17.5</code></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/blob/main/CHANGES.rst">coverage's changelog</a>.</em></p>
+    <blockquote>
+    <h2>Version 7.18.0 — 2026-11-29</h2>
+    <ul>
+    <li>
+    <p>Feature: <code>[run] source</code> (and <code>--source</code>) entries can now be glob
+    patterns, for example <code>packages/*/src</code>. A pattern is expanded to the
+    directories it matches when measurement starts, so monorepo packages are
+    measured, and their un-executed files reported, without listing each one.
+    A pattern that matches nothing issues a warning. Closes <code>issue 2400</code>_.</p>
+    </li>
+    <li>
+    <p>Feature: two new methods for plug-ins to use in their test suites, as
+    requested in <code>issue 920</code>_.  The :meth:<code>.Coverage.get_plugins</code> method returns
+    the currently registered plug-ins, including disabled ones. The
+    :meth:<code>.CoveragePlugin.is_enabled</code> method reports their current enabled
+    state.</p>
+    </li>
+    <li>
+    <p>Fix: <code>lcov</code> output now marks functions as starting on the first
+    non-signature line, fixing errors about &quot;inconsistent&quot; tracefiles during
+    combination.  Closed <code>issue 2394</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: XML and LCOV reports now honor the report context filter when
+    calculating coverage.</p>
+    </li>
+    <li>
+    <p>Fix: when two source roots each contained a package with the same name, the
+    XML report kept only one of the same-named files while still counting the
+    lines of both, so <code>lines-valid</code> disagreed with the <code>&lt;line&gt;</code> elements in
+    the document.  Closes <code>issue 1291</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: with <code>[html] show_contexts</code> enabled, re-running the HTML report kept
+    pages whose lines were unchanged, even when the contexts were different, so
+    they showed stale contexts. Closes <code>issue 2372</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: with the C tracer and branch coverage, an error while starting to trace
+    a function call (for example, <code>RecursionError</code> from <code>should_trace</code> when a
+    new file is entered near the recursion limit) left the previous call's file
+    in place. If the exception was caught, the function's return recorded arcs in
+    that other file, which could report lines as executed that never ran. Now a
+    call that fails to start records nothing, closing <code>issue 2385</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: missing branch explanations for exits from a <code>finally</code> clause could
+    incorrectly say a condition was always true, even when it was false while an
+    exception or return was pending. These explanations now describe the missing
+    jump without attributing it solely to the condition. Fixes <code>issue 867</code>_.</p>
+    </li>
+    <li>
+    <p>Fix: if a directory for the data file or a report couldn't be created, the
+    error was a raw traceback.  Now the error message names the file that was
+    being written.</p>
+    </li>
+    <li>
+    <p>Performance: line coverage reports are faster when many measurement contexts
+    cover the same file.</p>
+    </li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/3fd8953312e9be7e2cf91bb24ab01b1fb84ffeb8"><code>3fd8953</code></a> docs: sample HTML for 7.18.0</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/c9f806255113c1199b57d51016cf9e6d5ea8705c"><code>c9f8062</code></a> docs: prep for 7.18.0</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/cb613b42fc75da706018108eb915b58cbf974bd1"><code>cb613b4</code></a> ci: get ready for merge queue</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/8d9c7c46c84abe0fb11768d3297d541697fd477c"><code>8d9c7c4</code></a> fix: a failed call in the C tracer records nothing <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2385">#2385</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2386">#2386</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/1531afa09276698f4d8d465aefef865a04490d82"><code>1531afa</code></a> fix: honor context filters in XML and LCOV reports (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2418">#2418</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/6e3f18535cfe004b692104a30e3ee287ea0c2f34"><code>6e3f185</code></a> fix(xml): keep same-named files from different source roots (closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1291">#1291</a>) (#...</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/bc83928859cf50ad3e73d1d8619cb198b827a041"><code>bc83928</code></a> chore: bump the action-dependencies group with 2 updates (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2425">#2425</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/dbb7446450898dd97e24e4e042a2657cc67a18d9"><code>dbb7446</code></a> fix: html report needs to notice when only contexts change <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2372">#2372</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2373">#2373</a>)</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/4365f41f1b5c99c5e3823fb30f3351aace6bb328"><code>4365f41</code></a> docs: another issue closed</li>
+    <li><a href="https://github.com/coveragepy/coveragepy/commit/49003e37b017294d49e9515425490ebcb93b05ab"><code>49003e3</code></a> fix: make directory creation error messages more specific</li>
+    <li>Additional commits viewable in <a href="https://github.com/coveragepy/coveragepy/compare/7.17.4...7.18.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=coverage&package-manager=pip&previous-version=7.17.4&new-version=7.18.0)](https://docs.github.com/en/github/managing-secu
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#64 · Bump rcgen from 0.14.10 to 0.14.11](<https://github.com/Ise-Tom/Babel/pull/64>)
+
+**In review · Pending merge · CI: queued** · Head 3244058
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rcgen](https://github.com/rustls/rcgen) from 0.14.10 to 0.14.11.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/rustls/rcgen/releases">rcgen's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.14.11</h2>
+    <ul>
+    <li>Switch <code>KeyPair::generate()</code> to use <code>PKCS_ECDSA_P384_SHA384</code> instead of <code>PKCS_ECDSA_P256_SHA256</code>.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Prepare 0.14.11, backport p-384 by default preference by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/465">rustls/rcgen#465</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rcgen/commit/193a2600586cf524dd9a2a80d8addd8837c9c85c"><code>193a260</code></a> Cargo: v0.14.10 -&gt; 0.14.11</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/17fb1dbd4223b9eba1392fcb6fb4ff5ec5a5a99a"><code>17fb1db</code></a> extension: drop let_unit_value expectation</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/924785e6aa5225c77c1b8b09caf65aef95a039cd"><code>924785e</code></a> verify-tests: make rustls-webpki a dev-dependency</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/0a919f6ac5912521add97911be525a194d6767fb"><code>0a919f6</code></a> Use as_chunks instead of chunks_exact</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d1cb0ee2e47b789848161be71186bdd17017c4da"><code>d1cb0ee</code></a> key_pair: default to ECDSA P-384</li>
+    <li>See full diff in <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rcgen&package-manager=cargo&previous-version=0.14.10&new-version=0.14.11)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-tls-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#63 · Bump @playwright/test from 1.65.1 to 1.65.2 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/63>)
+
+**In review · Pending merge · CI: queued** · Head 554672e
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@playwright/test](https://github.com/microsoft/playwright) from 1.65.1 to 1.65.2.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/microsoft/playwright/releases">@​playwright/test's releases</a>.</em></p>
+    <blockquote>
+    <h2>v1.65.2</h2>
+    <h3>Bug Fixes</h3>
+    <ul>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44468">#44468</a> chore(deps): bump dependencies with advisories</li>
+    </ul>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/microsoft/playwright/commit/be480cb5adbb37990e8c7042025ae2dedfdc330a"><code>be480cb</code></a> chore: mark v1.65.2</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/88e87a96b3ed25ca020b2317bde55b516246840e"><code>88e87a9</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44468">#44468</a>): chore(deps): bump dependencies with advisories</li>
+    <li>See full diff in <a href="https://github.com/microsoft/playwright/compare/v1.65.1...v1.65.2">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@playwright/test&package-manager=npm_and_yarn&previous-version=1.65.1&new-version=1.65.2)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#62 · Bump globals from 17.14.0 to 17.15.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/62>)
+
+**In review · Pending merge · CI: queued** · Head be6c67d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [globals](https://github.com/sindresorhus/globals) from 17.14.0 to 17.15.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/sindresorhus/globals/releases">globals's releases</a>.</em></p>
+    <blockquote>
+    <h2>v17.15.0</h2>
+    <ul>
+    <li>Update globals (2026-12-01) (<a href="https://redirect.github.com/sindresorhus/globals/issues/356">#356</a>)  5fd6e39</li>
+    </ul>
+    <hr />
+    <p><a href="https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.0">https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.0</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/sindresorhus/globals/commit/a6fa94e1b56fdb6b9e5cfd28f82087cbf9c107c5"><code>a6fa94e</code></a> 17.15.0</li>
+    <li><a href="https://github.com/sindresorhus/globals/commit/5fd6e39dcc4ff3236d51adfc0342d565f4d67895"><code>5fd6e39</code></a> Update globals (2026-12-01) (<a href="https://redirect.github.com/sindresorhus/globals/issues/356">#356</a>)</li>
+    <li>See full diff in <a href="https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=globals&package-manager=npm_and_yarn&previous-version=17.14.0&new-version=17.15.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#61 · Bump rcgen from 0.14.10 to 0.14.11 in /fuzz](<https://github.com/Ise-Tom/Babel/pull/61>)
+
+**In review · Pending merge · CI: queued** · Head 8ff5ca4
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rcgen](https://github.com/rustls/rcgen) from 0.14.10 to 0.14.11.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/rustls/rcgen/releases">rcgen's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.14.11</h2>
+    <ul>
+    <li>Switch <code>KeyPair::generate()</code> to use <code>PKCS_ECDSA_P384_SHA384</code> instead of <code>PKCS_ECDSA_P256_SHA256</code>.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Prepare 0.14.11, backport p-384 by default preference by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/465">rustls/rcgen#465</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rcgen/commit/193a2600586cf524dd9a2a80d8addd8837c9c85c"><code>193a260</code></a> Cargo: v0.14.10 -&gt; 0.14.11</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/17fb1dbd4223b9eba1392fcb6fb4ff5ec5a5a99a"><code>17fb1db</code></a> extension: drop let_unit_value expectation</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/924785e6aa5225c77c1b8b09caf65aef95a039cd"><code>924785e</code></a> verify-tests: make rustls-webpki a dev-dependency</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/0a919f6ac5912521add97911be525a194d6767fb"><code>0a919f6</code></a> Use as_chunks instead of chunks_exact</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d1cb0ee2e47b789848161be71186bdd17017c4da"><code>d1cb0ee</code></a> key_pair: default to ECDSA P-384</li>
+    <li>See full diff in <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rcgen&package-manager=cargo&previous-version=0.14.10&new-version=0.14.11)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- fuzz/Cargo.lock
+- fuzz/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#60 · Bump actions/setup-node from 7.1.0 to 7.2.0](<https://github.com/Ise-Tom/Babel/pull/60>)
+
+**In review · Pending merge · CI: in\_progress** · Head 2b8ecd2
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [actions/setup-node](https://github.com/actions/setup-node) from 7.1.0 to 7.2.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/actions/setup-node/releases">actions/setup-node's releases</a>.</em></p>
+    <blockquote>
+    <h2>v7.2.0</h2>
+    <h2>What's Changed</h2>
+    <h3>Enhancements:</h3>
+    <ul>
+    <li>fix: avoid GitHub API rate limits for the Node manifest by <a href="https://github.com/BridgeAR"><code>@​BridgeAR</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1627">actions/setup-node#1627</a></li>
+    <li>fix: exclude prereleases when resolving latest/current/node aliases by <a href="https://github.com/v-gowridurgad"><code>@​v-gowridurgad</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1668">actions/setup-node#1668</a></li>
+    <li>feat: add allow-alpha input for Node.js alpha releases by <a href="https://github.com/v-priyagupta108"><code>@​v-priyagupta108</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1674">actions/setup-node#1674</a></li>
+    <li>fix: send GitHub token instead of mirror-token to GitHub endpoints by <a href="https://github.com/EnesKartal"><code>@​EnesKartal</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1669">actions/setup-node#1669</a></li>
+    </ul>
+    <h3>Dependency updates:</h3>
+    <ul>
+    <li>Bump handlebars from 4.7.9 to 4.7.10 by <a href="https://github.com/dependabot"><code>@​dependabot</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1648">actions/setup-node#1648</a></li>
+    <li>Bump undici from 6.29.0 to 6.29.1 and Package version update by <a href="https://github.com/dependabot"><code>@​dependabot</code></a> in <a href="https://redirect.github.com/actions/setup-node/pull/1658">actions/setup-node#1658</a></li>
+    </ul>
+    <h2>New Contributors</h2>
+    <ul>
+    <li><a href="https://github.com/BridgeAR"><code>@​BridgeAR</code></a> made their first contribution in <a href="https://redirect.github.com/actions/setup-node/pull/1627">actions/setup-node#1627</a></li>
+    <li><a href="https://github.com/EnesKartal"><code>@​EnesKartal</code></a> made their first contribution in <a href="https://redirect.github.com/actions/setup-node/pull/1669">actions/setup-node#1669</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/actions/setup-node/compare/v7.1.0...v7.2.0">https://github.com/actions/setup-node/compare/v7.1.0...v7.2.0</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/actions/setup-node/commit/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce"><code>8fccf15</code></a> chore(deps): bump undici from 6.29.0 to 6.29.1 and Package version update (<a href="https://redirect.github.com/actions/setup-node/issues/1">#1</a>...</li>
+    <li><a href="https://github.com/actions/setup-node/commit/62c15e112d641025ceee90b90f9585f8ed44f3fa"><code>62c15e1</code></a> fix: send GitHub token instead of mirror-token to GitHub endpoints (<a href="https://redirect.github.com/actions/setup-node/issues/1669">#1669</a>)</li>
+    <li><a href="https://github.com/actions/setup-node/commit/387287a7d32bdc8b6ab6db35e67b89becb1ef1b0"><code>387287a</code></a> feat: add allow-alpha input for Node.js alpha releases (<a href="https://redirect.github.com/actions/setup-node/issues/1674">#1674</a>)</li>
+    <li><a href="https://github.com/actions/setup-node/commit/66f83c8206e0997178c8fd7bf1da9efccf5dd388"><code>66f83c8</code></a> fix: exclude prereleases when resolving latest/current/node aliases (<a href="https://redirect.github.com/actions/setup-node/issues/1668">#1668</a>)</li>
+    <li><a href="https://github.com/actions/setup-node/commit/436c65619b12c9e37ff20a4700145cc387898a7d"><code>436c656</code></a> Bump handlebars from 4.7.9 to 4.7.10 (<a href="https://redirect.github.com/actions/setup-node/issues/1648">#1648</a>)</li>
+    <li><a href="https://github.com/actions/setup-node/commit/101b3474143230c3562bd21f0b3c3f8254784571"><code>101b347</code></a> fix: avoid GitHub API rate limits for the Node manifest (<a href="https://redirect.github.com/actions/setup-node/issues/1627">#1627</a>)</li>
+    <li>See full diff in <a href="https://github.com/actions/setup-node/compare/949feb2413d6458794dcd2491c4babbbce0c15c1...8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=actions/setup-node&package-manager=github_actions&previous-version=7.1.0&new-version=7.2.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- .github/workflows/dashboard.yml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 ### [\#59 · Bump zizmor from 1.32.0 to 1.33.1](<https://github.com/Ise-Tom/Babel/pull/59>)
 
@@ -348,138 +917,6 @@ No structured work increment delta was imported; inspect the description/files.
 
 - dashboard/package-lock.json
 - dashboard/package.json
-
-No structured work increment delta was imported; inspect the description/files.
-
-
-</details>
-
-### [\#57 · Bump coverage from 7.17.4 to 7.17.5](<https://github.com/Ise-Tom/Babel/pull/57>)
-
-**In review · Pending merge · CI: failure** · Head 6814334
-
-<details>
-<summary>Description, changed files and proposed progress</summary>
-
-**PR description (untrusted text):**
-
-    Bumps [coverage](https://github.com/coveragepy/coveragepy) from 7.17.4 to 7.17.5.
-    <details>
-    <summary>Release notes</summary>
-    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/releases">coverage's releases</a>.</em></p>
-    <blockquote>
-    <h2>7.17.5</h2>
-    <h2>Version 7.17.5 — 2026-11-23</h2>
-    <ul>
-    <li>Fix: the reporting commands (<code>report</code>, <code>html</code>, <code>xml</code>, <code>json</code>, <code>lcov</code>, and <code>annotate</code>) used to put the current directory first on <code>sys.path</code>, to let plugins import local files. Now the current directory is added only if plugins are configured, and at the end of <code>sys.path</code>, so local files can’t replace other modules.</li>
-    <li>Fix: local plugins interfered with <code>erase</code> and <code>combine</code> as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">issue 1726</a> and <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1979">issue 1979</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2253">pull 2253</a>).</li>
-    <li>Fix: with the sysmon core on Python 3.14, starting and stopping a second Coverage object stopped the first one from measuring code it had already run. Closes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">issue 2302</a>.</li>
-    <li>Fix: combining data files failed with “Conflicting file tracer name” when one data file only listed a file without measuring it (as unexecuted source files are) and another measured the same file with a plugin. This happened in pytest-cov’s distributed testing. Now a file with no measurements doesn’t conflict with a plugin’s measurements. Fixes <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2358">issue 2358</a>.</li>
-    <li>Fix: saving data while another thread started measuring a new file handled by a plugin could fail with “dictionary changed size during iteration”. Fixed in <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2382">pull 2382</a>.</li>
-    <li>Fix: a keyboard interrupt at just the wrong moment could leave a lock locked and prevent saving data, as reported in <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2383">issue 2383</a>. This is now fixed (<a href="https://redirect.github.com/coveragepy/coveragepy/pull/2396">pull 2396</a>).</li>
-    </ul>
-    <p>:arrow_right:  PyPI page: <a href="https://pypi.org/project/coverage/7.17.5">coverage 7.17.5</a>.
-    :arrow_right:  To install: <code>python3 -m pip install coverage==7.17.5</code></p>
-    </blockquote>
-    </details>
-    <details>
-    <summary>Changelog</summary>
-    <p><em>Sourced from <a href="https://github.com/coveragepy/coveragepy/blob/main/CHANGES.rst">coverage's changelog</a>.</em></p>
-    <blockquote>
-    <h2>Version 7.17.5 — 2026-11-23</h2>
-    <ul>
-    <li>
-    <p>Fix: the reporting commands (<code>report</code>, <code>html</code>, <code>xml</code>, <code>json</code>,
-    <code>lcov</code>, and <code>annotate</code>) used to put the current directory first on
-    <code>sys.path</code>, to let plugins import local files.  Now the current directory
-    is added only if plugins are configured, and at the end of <code>sys.path</code>, so
-    local files can't replace other modules.</p>
-    </li>
-    <li>
-    <p>Fix: local plugins interfered with <code>erase</code> and <code>combine</code> as reported in
-    <code>issue 1726</code>_ and <code>issue 1979</code><em>. This is now fixed (<code>pull 2253</code></em>).</p>
-    </li>
-    <li>
-    <p>Fix: with the sysmon core on Python 3.14, starting and stopping a second
-    Coverage object stopped the first one from measuring code it had already
-    run. Closes <code>issue 2302</code>_.</p>
-    </li>
-    <li>
-    <p>Fix: combining data files failed with &quot;Conflicting file tracer name&quot; when
-    one data file only listed a file without measuring it (as unexecuted source
-    files are) and another measured the same file with a plugin. This happened
-    in pytest-cov's distributed testing.  Now a file with no measurements doesn't
-    conflict with a plugin's measurements.  Fixes <code>issue 2358</code>_.</p>
-    </li>
-    <li>
-    <p>Fix: saving data while another thread started measuring a new file handled
-    by a plugin could fail with &quot;dictionary changed size during iteration&quot;.
-    Fixed in <code>pull 2382</code>_.</p>
-    </li>
-    <li>
-    <p>Fix: a keyboard interrupt at just the wrong moment could leave a lock locked
-    and prevent saving data, as reported in <code>issue 2383</code><em>. This is now fixed
-    (<code>pull 2396</code></em>).</p>
-    </li>
-    </ul>
-    <p>.. _issue 1726: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">coveragepy/coveragepy#1726</a>
-    .. _issue 1979: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1979">coveragepy/coveragepy#1979</a>
-    .. _pull 2253: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2253">coveragepy/coveragepy#2253</a>
-    .. _issue 2302: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">coveragepy/coveragepy#2302</a>
-    .. _issue 2358: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2358">coveragepy/coveragepy#2358</a>
-    .. _pull 2382: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2382">coveragepy/coveragepy#2382</a>
-    .. _issue 2383: <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2383">coveragepy/coveragepy#2383</a>
-    .. _pull 2396: <a href="https://redirect.github.com/coveragepy/coveragepy/pull/2396">coveragepy/coveragepy#2396</a></p>
-    <p>.. _changelog-7.17.4:</p>
-    </blockquote>
-    </details>
-    <details>
-    <summary>Commits</summary>
-    <ul>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/f1a83cfad76a17d72b0fc44d46815ae96ac3ebf6"><code>f1a83cf</code></a> docs: sample HTML for 7.17.5</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/fb2a44710c2c452d60ae0eef3cb145bceabd4dbd"><code>fb2a447</code></a> docs: prep for 7.17.5</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/bde95fa6b438365125bda5a300020305c09833bd"><code>bde95fa</code></a> fix: prevent a metacov deadlock</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/0d6501edfb1e809aa8b39a49a23c6faaa22f207f"><code>0d6501e</code></a> ci: always measure metacov in the testsuite, drop metacov as separate jobs</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/bc42cc34c6cfb9ef78d4a46cd0ab4d5746a58aa1"><code>bc42cc3</code></a> Fix: local plugins are importable for erase and combine <a href="https://redirect.github.com/coveragepy/coveragepy/issues/1726">#1726</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2253">#2253</a>)</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/2e689bacb9c35c85c266c0852f7e1cbe505c4ac0"><code>2e689ba</code></a> fix: plugins should have the current dir at the end of sys.path</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/f521f630a85b28ef89129b0104496bc0d5f658c6"><code>f521f63</code></a> build: misc action cleanups</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/e3e2646068b4743eddb010cb9af7e8f94de8ef3d"><code>e3e2646</code></a> build: a final step in coverage.yml to require</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/ae0735c6048b41f419ee35b23051e563c31101ad"><code>ae0735c</code></a> fix: keep measuring seen code after a nested sysmon Coverage stops <a href="https://redirect.github.com/coveragepy/coveragepy/issues/2302">#2302</a> (<a href="https://redirect.github.com/coveragepy/coveragepy/issues/2410">#2410</a>)</li>
-    <li><a href="https://github.com/coveragepy/coveragepy/commit/a538aa9f34e3a94ba504505c70c0256974086102"><code>a538aa9</code></a> test: replace two slow tests with a focused mocking test</li>
-    <li>Additional commits viewable in <a href="https://github.com/coveragepy/coveragepy/compare/7.17.4...7.17.5">compare view</a></li>
-    </ul>
-    </details>
-    <br />
-    
-    
-    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=coverage&package-manager=pip&previous-version=7.17.4&new-version=7.17.5)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
-    
-    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
-    
-    [//]: # (dependabot-automerge-start)
-    [//]: # (dependabot-automerge-end)
-    
-    ---
-    
-    <details>
-    <summary>Dependabot commands and options</summary>
-    <br />
-    
-    You can trigger Dependabot actions by commenting on this PR:
-    - `@dependabot rebase` will rebase this PR
-    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
-    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
-    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
-    
-    
-    </details>
-
-**Changed files:**
-
-- requirements-ci.in
-- requirements-ci.txt
 
 No structured work increment delta was imported; inspect the description/files.
 
