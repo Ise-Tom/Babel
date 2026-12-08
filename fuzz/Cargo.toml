@@ -13,7 +13,7 @@ babel-dns = { path = "../native/babel-dns", version = "=0.1.0" }
 libfuzzer-sys = "=0.4.13"
 babel-tls-lab = { path = "../native/babel-tls-lab", version = "=0.1.0" }
 rustls = { version = "=0.23.46", default-features = false, features = ["std", "ring", "tls12"] }
-rcgen = { version = "=0.14.10", default-features = false, features = ["ring"] }
+rcgen = { version = "=0.14.11", default-features = false, features = ["ring"] }
 babel-ldap = { path = "../native/babel-ldap", version = "=0.1.0" }
 
 [[bin]]
