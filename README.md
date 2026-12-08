@@ -51,13 +51,97 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-08T16:45:03\+01:00.
+GitHub metadata checked: 2026-12-08T16:49:00\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
 
+### [\#67 · Bump tokio-postgres from 0.7.18 to 0.7.19](<https://github.com/Ise-Tom/Babel/pull/67>)
+
+**In review · Pending merge · CI: unknown** · Head 9b7b91d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [tokio-postgres](https://github.com/rust-postgres/rust-postgres) from 0.7.18 to 0.7.19.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/rust-postgres/rust-postgres/releases">tokio-postgres's releases</a>.</em></p>
+    <blockquote>
+    <h2>tokio-postgres v0.7.19</h2>
+    <h3>Added</h3>
+    <ul>
+    <li>Added support for <code>jiff</code> 1.0 via the <code>with-jiff-1</code> feature.</li>
+    <li>Added support for the <code>runtime</code> feature on <code>wasm32-wasip2</code>. This requires <code>tokio</code> 1.51 or newer built with
+    <code>--cfg tokio_unstable</code>. On <code>wasm32-wasip2</code> only, host names are currently resolved with a blocking
+    <code>std::net::ToSocketAddrs</code> call, which stalls the runtime until the lookup completes, as <code>tokio::net::lookup_host</code>
+    relies on a blocking thread pool that isn't available there. Other targets are not affected and keep using
+    <code>tokio::net::lookup_host</code>, which <code>wasm32-wasip2</code> will switch to as well once <code>tokio</code> supports it there.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+    <li>Fixed type lookups failing when a schema ahead of <code>pg_catalog</code> in the <code>search_path</code> defines its own <code>=</code> or <code>&gt;</code> operators.</li>
+    <li>Fixed the <code>tcp_user_timeout</code> connection string option being parsed as seconds instead of milliseconds.</li>
+    </ul>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/187fa1a7ace846f87269fa1587cf96af88578e73"><code>187fa1a</code></a> Release tokio-postgres v0.7.19</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/62aea953a39f0072e410fba730c384287dcd92df"><code>62aea95</code></a> Release postgres-types v0.2.15</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/aacf0fbf36f109b069c935ff82f7f914c0407516"><code>aacf0fb</code></a> Release postgres-derive v0.4.10</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/33945f9f25d37da6594d0d5ef9a0e49cbeb6c1b7"><code>33945f9</code></a> Release postgres-protocol v0.6.13</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/c6cec34455cb8f19e9a521058ef758b2d63fcc81"><code>c6cec34</code></a> fix(tokio): import PathBuf only where Unix sockets exist</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/fae0e41b9c424caf68569595048b2928400da7a2"><code>fae0e41</code></a> feat(tokio): support the runtime feature on wasm32-wasip2</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/20d341c754301a8fb029b419228b649c02105954"><code>20d341c</code></a> Parse TCP user timeout connection values as milliseconds</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/8e8f04068517cfe289e0b3074886e5c696410842"><code>8e8f040</code></a> fix(tokio): qualify the operators of the type lookup queries</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/463207e515dc9485bada218bd54de90ab89169d8"><code>463207e</code></a> Support time::UtcDateTime for TIMESTAMPTZ</li>
+    <li><a href="https://github.com/rust-postgres/rust-postgres/commit/2071b365fe6f83cba38c36ff9091250784f5a045"><code>2071b36</code></a> feat: add support for jiff 1.0</li>
+    <li>Additional commits viewable in <a href="https://github.com/rust-postgres/rust-postgres/compare/tokio-postgres-v0.7.18...tokio-postgres-v0.7.19">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=tokio-postgres&package-manager=cargo&previous-version=0.7.18&new-version=0.7.19)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-store-driver-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
 ### [\#66 · Bump rustls from 0.23.46 to 0.23.48](<https://github.com/Ise-Tom/Babel/pull/66>)
 
-**In review · Pending merge · CI: unknown** · Head b43240b
+**In review · Pending merge · CI: queued** · Head b43240b
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -120,7 +204,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#65 · Bump coverage from 7.17.4 to 7.18.0](<https://github.com/Ise-Tom/Babel/pull/65>)
 
-**In review · Pending merge · CI: unknown** · Head 4e03f8d
+**In review · Pending merge · CI: queued** · Head 4e03f8d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -402,7 +486,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#62 · Bump globals from 17.14.0 to 17.15.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/62>)
 
-**In review · Pending merge · CI: queued** · Head be6c67d
+**In review · Pending merge · CI: in\_progress** · Head be6c67d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
