@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-08T16:50:13\+01:00.
+GitHub metadata checked: 2026-12-08T16:50:58\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -347,7 +347,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#64 · Bump rcgen from 0.14.10 to 0.14.11](<https://github.com/Ise-Tom/Babel/pull/64>)
 
-**In review · Pending merge · CI: in\_progress** · Head 3244058
+**In review · Pending merge · CI: failure** · Head 3244058
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -420,7 +420,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#63 · Bump @playwright/test from 1.65.1 to 1.65.2 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/63>)
 
-**In review · Pending merge · CI: in\_progress** · Head 554672e
+**In review · Pending merge · CI: failure** · Head 554672e
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
