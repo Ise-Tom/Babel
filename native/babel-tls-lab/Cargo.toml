@@ -10,5 +10,5 @@ license.workspace = true
 rustls = { version = "=0.23.46", default-features = false, features = ["std", "ring", "tls12"] }
 
 [dev-dependencies]
-rcgen = { version = "=0.14.10", default-features = false, features = ["ring"] }
+rcgen = { version = "=0.14.11", default-features = false, features = ["ring"] }
 proptest = "=1.12.0"
