@@ -51,9 +51,9 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-09T22:22:10\+01:00.
+GitHub metadata checked: 2026-12-11T00:02:29\+01:00.
 
-**Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
+**Current main CI: in\_progress.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#67 · Bump tokio-postgres from 0.7.18 to 0.7.19](<https://github.com/Ise-Tom/Babel/pull/67>)
 
