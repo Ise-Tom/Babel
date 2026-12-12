@@ -51,9 +51,54 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-12T00:47:39\+01:00.
+GitHub metadata checked: 2026-12-12T19:20:47\+01:00.
 
 **Current main CI: failure.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#68 · Restore required dependency audits](<https://github.com/Ise-Tom/Babel/pull/68>)
+
+**Draft · Pending merge · CI: in\_progress** · Head fde53f0
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    ## Changes
+    
+    - Update locked Python `filelock` to 4.3.0 and dashboard transitive resolutions for `cross-spawn` (7.1.2) and `minimatch` (11.0.12).
+    - Resolve `pin-project-lite` to 0.2.19 in the workspace lock and the Serde family to 1.0.230 in both Cargo locks.
+    - Record the repair and its evidence in dashboard work item W76. Keep all existing audit gates enabled.
+    
+    ## Verification
+    
+    - Locked pip-audit and npm audit passed locally.
+    - Locked cargo-deny passed for both workspace and fuzz manifests.
+    - Dashboard type check, lint, build, 36 Playwright checks, and progress validation passed locally.
+    - [Failed baseline CI run](https://github.com/Ise-Tom/Babel/actions/runs/48900107591).
+
+**Changed files:**
+
+- Cargo.lock
+- dashboard/package-lock.json
+- dashboard/progress.json
+- fuzz/Cargo.lock
+- requirements-ci.txt
+
+#### Proposed W76 · Restore required dependency audits
+
+**Requirements:** P00-04, P10-09
+
+**How it was done:** Refreshed the Python filelock pin, the dashboard cross-spawn and minimatch resolutions, and the yanked Rust pin-project-lite and Serde resolutions. The existing audit policies still apply.
+
+**Recorded validation:** The locked Python, npm, and Rust audits passed locally, including cargo-deny for both Cargo locks. Dashboard type checks, lint, build, and all 36 browser checks passed.
+
+**Limits and remaining work:** The required hosted CI checks verify the complete pull request. This repair adds CI evidence for existing requirements.
+
+**PR-head evidence:** [requirements-ci.txt](<https://github.com/Ise-Tom/Babel/blob/fde53f0726333031765a243e3c10381d68409685/requirements-ci.txt>) · [dashboard/package-lock.json](<https://github.com/Ise-Tom/Babel/blob/fde53f0726333031765a243e3c10381d68409685/dashboard/package-lock.json>) · [Cargo.lock](<https://github.com/Ise-Tom/Babel/blob/fde53f0726333031765a243e3c10381d68409685/Cargo.lock>) · [fuzz/Cargo.lock](<https://github.com/Ise-Tom/Babel/blob/fde53f0726333031765a243e3c10381d68409685/fuzz/Cargo.lock>)
+
+
+</details>
 
 ### [\#67 · Bump tokio-postgres from 0.7.18 to 0.7.19](<https://github.com/Ise-Tom/Babel/pull/67>)
 
@@ -1440,6 +1485,8 @@ Owner accepted the pinned Phase 0 scope on 22 November 2026. The full original P
 **Acceptance review:** Project owner \(explicit approval in the Babel management chat\), 2026-11-22. The project owner explicitly approved P00-04 on 22 November 2026 as part of the Phase 0 batch decision, for the exact scope and limits in the pinned packet. Full original P00-04 memory-safe toolchain/parser-baseline gate for linux-x86\_64-gnu-bounded-parser-v1; no native AD or whole-server qualification. Packet: https://github.com/Ise-Tom/Babel/blob/900a24e7cd38957905d00f628e0b5445511ae52d/docs/validation/p00-04.md . Delivery: https://github.com/Ise-Tom/Babel/pull/29 . Passing CI: https://github.com/Ise-Tom/Babel/actions/runs/44376168435 .
 
 **Validation packet:** Full original P00-04 memory-safe toolchain/parser-baseline gate for linux-x86\_64-gnu-bounded-parser-v1; no native AD or whole-server qualification. [Merged PR \#29](<https://github.com/Ise-Tom/Babel/pull/29>) · [Review packet](<https://github.com/Ise-Tom/Babel/blob/900a24e7cd38957905d00f628e0b5445511ae52d/docs/validation/p00-04.md>)
+
+**Pending PR proposals:** [\#68: Restore required dependency audits](<https://github.com/Ise-Tom/Babel/pull/68>). See [open PR progress](#open-pull-requests).
 
 **Implementation explanations:** W01: Native Rust workspace and reproducible builds; W27: Record PostgreSQL selection and a reviewable native state contract; W35: Map security ownership and dependency/rights qualification gaps; W39: Refine phase requirements by independent acceptance obligations; W42: Qualify a bounded Rustls/ring TLS candidate with independent enforcement tests; W50: Complete the qualified Linux/Rust toolchain and bounded parser baseline. See the [implementation journal](#implementation-journal).
 
@@ -3574,6 +3621,8 @@ No implementation or acceptance evidence recorded.
 **Associated features:** [K-06: Hardened release governance and maintainer continuity](<https://github.com/Ise-Tom/Babel/blob/299759a7821f213e1678f753e5c81d1cefa99409/docs/security-roadmap.md>)
 
 **Acceptance evidence required:** Actual required-check/review/ref/environment protections are verified where supported; unavailable private-repo features remain explicit release risks.
+
+**Pending PR proposals:** [\#68: Restore required dependency audits](<https://github.com/Ise-Tom/Babel/pull/68>). See [open PR progress](#open-pull-requests).
 
 **Implementation explanations:** W29: Verify owner-applied repository protections and security settings; W30: Validate existing source-release protections before draft source prereleases; W31: Adapt development governance to the sole maintainer without bypassing CI; W62: Require descriptive development branch names. See the [implementation journal](#implementation-journal).
 
