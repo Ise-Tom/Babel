@@ -3309,6 +3309,39 @@
       "problems": [
         "I04"
       ]
+    },
+    {
+      "id": "W76",
+      "title": "Restore required dependency audits",
+      "status": "implemented",
+      "kind": "implementation",
+      "requirements": [
+        "P00-04",
+        "P10-09"
+      ],
+      "how": "Refreshed the Python filelock pin, the dashboard cross-spawn and minimatch resolutions, and the yanked Rust pin-project-lite and Serde resolutions. The existing audit policies still apply.",
+      "verification": "The locked Python, npm, and Rust audits passed locally, including cargo-deny for both Cargo locks. Dashboard type checks, lint, build, and all 36 browser checks passed.",
+      "limitations": "The required hosted CI checks verify the complete pull request. This repair adds CI evidence for existing requirements.",
+      "source_revision": "6afe0e52eaaceda34030a8e361753a6d6c4ad748",
+      "sources": [
+        {
+          "path": "requirements-ci.txt",
+          "label": "Python dependency lock"
+        },
+        {
+          "path": "dashboard/package-lock.json",
+          "label": "Dashboard npm dependency lock"
+        },
+        {
+          "path": "Cargo.lock",
+          "label": "Workspace Cargo lock"
+        },
+        {
+          "path": "fuzz/Cargo.lock",
+          "label": "Fuzz Cargo lock"
+        }
+      ],
+      "problems": []
     }
   ],
   "problems": [
