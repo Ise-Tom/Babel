@@ -51,11 +51,810 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-15T03:07:53\+01:00.
+GitHub metadata checked: 2026-12-15T16:44:57\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
-No open pull requests against main were observed.
+### [\#77 · Bump getrandom from 0.4.3 to 0.4.4](<https://github.com/Ise-Tom/Babel/pull/77>)
+
+**In review · Pending merge · CI: unknown** · Head f265419
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [getrandom](https://github.com/rust-random/getrandom) from 0.4.3 to 0.4.4.
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/rust-random/getrandom/blob/master/CHANGELOG.md">getrandom's changelog</a>.</em></p>
+    <blockquote>
+    <h2><a href="https://github.com/rust-random/getrandom/compare/v0.4.3...v0.4.4">0.4.4</a> - 2026-12-07</h2>
+    <h3>Added</h3>
+    <ul>
+    <li>Apache NuttX support (<a href="https://redirect.github.com/rust-random/getrandom/issues/861">#861</a>)</li>
+    <li>Support for <code>target_os = &quot;qnx&quot;</code> via the <code>use_file</code> backend (<a href="https://redirect.github.com/rust-random/getrandom/issues/884">#884</a>)</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+    <li>Deprecation warning for <code>libc::INT_MAX</code> <a href="https://redirect.github.com/rust-random/getrandom/issues/868">#868</a></li>
+    <li>Compilation error caused by custom backend errors when backend is
+    overridden using <code>getrandom_backend</code> configuration flag (<a href="https://redirect.github.com/rust-random/getrandom/issues/876">#876</a>)</li>
+    <li>Signature of <code>esp_fill_random</code> extern function in <code>esp_idf</code> backend (<a href="https://redirect.github.com/rust-random/getrandom/issues/885">#885</a>)</li>
+    <li>Handling of unexpected error values in <code>wasi_p1</code> backend (<a href="https://redirect.github.com/rust-random/getrandom/issues/885">#885</a>)</li>
+    </ul>
+    <h3>Changed</h3>
+    <ul>
+    <li>Bumped <code>r-efi</code> dependency to v7 (<a href="https://redirect.github.com/rust-random/getrandom/issues/869">#869</a>)</li>
+    <li>Removed <code>wasm-bindgen-test</code> dev dependency (<a href="https://redirect.github.com/rust-random/getrandom/issues/870">#870</a>)</li>
+    <li>Use <code>libc::getrandom</code> on Redox instead of reading <code>/dev/urandom</code> (<a href="https://redirect.github.com/rust-random/getrandom/issues/871">#871</a>)</li>
+    <li>Use <code>CCRandomGenerateBytes</code> on macOS instead of <code>getentropy</code> (<a href="https://redirect.github.com/rust-random/getrandom/issues/879">#879</a>)</li>
+    </ul>
+    <h3>Removed</h3>
+    <ul>
+    <li><code>getrandom::implementation::{u32, u64}</code> attribute macros (<a href="https://redirect.github.com/rust-random/getrandom/issues/882">#882</a>)</li>
+    </ul>
+    <p><a href="https://redirect.github.com/rust-random/getrandom/issues/861">#861</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/861">rust-random/getrandom#861</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/868">#868</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/868">rust-random/getrandom#868</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/869">#869</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/869">rust-random/getrandom#869</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/870">#870</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/870">rust-random/getrandom#870</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/871">#871</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/871">rust-random/getrandom#871</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/876">#876</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/876">rust-random/getrandom#876</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/879">#879</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/879">rust-random/getrandom#879</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/882">#882</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/882">rust-random/getrandom#882</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/884">#884</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/884">rust-random/getrandom#884</a>
+    <a href="https://redirect.github.com/rust-random/getrandom/issues/885">#885</a>: <a href="https://redirect.github.com/rust-random/getrandom/pull/885">rust-random/getrandom#885</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rust-random/getrandom/commit/c825e843b9fc1dd4b9b678241faeb4114efc0bf3"><code>c825e84</code></a> Release v0.4.4 (<a href="https://redirect.github.com/rust-random/getrandom/issues/872">#872</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/1fac18081ed8d15ab2f1b4ced10da6f91e30e6dd"><code>1fac180</code></a> backends: fix esp_idf FFI signature and wasi_p1 negation (<a href="https://redirect.github.com/rust-random/getrandom/issues/885">#885</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/173262fe9e9c6dd05c40266a66fdf6a6e2193b49"><code>173262f</code></a> Add support for <code>target_os = &quot;qnx&quot;</code> via the <code>use_file</code> backend (<a href="https://redirect.github.com/rust-random/getrandom/issues/884">#884</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/ca83fda92187b0ac1135e122064961e8f46e32a2"><code>ca83fda</code></a> Remove stale doc for <code>getrandom::Error</code> (<a href="https://redirect.github.com/rust-random/getrandom/issues/883">#883</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/4c48f01e13b4cd758bf0a43c137cd8a8337b747b"><code>4c48f01</code></a> Remove <code>implementation::{u32, u64}</code> attribute macros (<a href="https://redirect.github.com/rust-random/getrandom/issues/882">#882</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/97a7d496d9570cc138abd3b8b79690c75a66927f"><code>97a7d49</code></a> Use CCRandomGenerateBytes on macOS (<a href="https://redirect.github.com/rust-random/getrandom/issues/879">#879</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/967752d9889ce890c7ac2c8d304d1748d7911d11"><code>967752d</code></a> Fix compilation error caused by custom backend errors on backend override (<a href="https://redirect.github.com/rust-random/getrandom/issues/876">#876</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/6a04900732207b537b2d3ea7bee61ab0a6c6ca9f"><code>6a04900</code></a> Use <code>libc::getrandom</code> on Redox (<a href="https://redirect.github.com/rust-random/getrandom/issues/871">#871</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/efc4daaaf5c7698b4d185d193e0a88fcc4cc6abb"><code>efc4daa</code></a> Tweak Web WASM tests (<a href="https://redirect.github.com/rust-random/getrandom/issues/870">#870</a>)</li>
+    <li><a href="https://github.com/rust-random/getrandom/commit/7ce68004541895b6939c5ed64c8db7e8652e3be8"><code>7ce6800</code></a> Bump <code>r-efi</code> dependency to v7 (<a href="https://redirect.github.com/rust-random/getrandom/issues/869">#869</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/rust-random/getrandom/compare/v0.4.3...v0.4.4">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=getrandom&package-manager=cargo&previous-version=0.4.3&new-version=0.4.4)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-directory/Cargo.toml
+- native/babel-ldap-directory/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#76 · Bump rcgen from 0.14.10 to 0.14.12](<https://github.com/Ise-Tom/Babel/pull/76>)
+
+**In review · Pending merge · CI: unknown** · Head a09d1ee
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rcgen](https://github.com/rustls/rcgen) from 0.14.10 to 0.14.12.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/rustls/rcgen/releases">rcgen's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.14.12</h2>
+    <ul>
+    <li>Support ML-DSA PKCS#8 key import.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Backport ML-DSA PKCS#8 improvements, prepare 0.14.12 by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/471">rustls/rcgen#471</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.11...v0.14.12">https://github.com/rustls/rcgen/compare/v0.14.11...v0.14.12</a></p>
+    <h2>0.14.11</h2>
+    <ul>
+    <li>Switch <code>KeyPair::generate()</code> to use <code>PKCS_ECDSA_P384_SHA384</code> instead of <code>PKCS_ECDSA_P256_SHA256</code>.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Prepare 0.14.11, backport p-384 by default preference by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/465">rustls/rcgen#465</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rcgen/commit/40602321e124d9d559defcd2a38106305991714d"><code>4060232</code></a> Cargo: v0.14.11 -&gt; 0.14.12</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/f9facf403235d410d71567e66fba3e0ddcf83f4b"><code>f9facf4</code></a> key_pair: support PKCS#8 ML-DSA w/ KeyPair::try_from</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/7138177732a8814e170ed196279b3848a819ad2f"><code>7138177</code></a> key_pair: rename key to der in KeyPair::try_from</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d2ba3ee03db831c0dad50a52e261ba02242e80ef"><code>d2ba3ee</code></a> key_pair: borrow PKCS#8 DER during parsing</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/36fec81e695dbc59257bd11f18d1cc54cf812f13"><code>36fec81</code></a> key_pair: support ML-DSA PKCS#8 key imports</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/193a2600586cf524dd9a2a80d8addd8837c9c85c"><code>193a260</code></a> Cargo: v0.14.10 -&gt; 0.14.11</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/17fb1dbd4223b9eba1392fcb6fb4ff5ec5a5a99a"><code>17fb1db</code></a> extension: drop let_unit_value expectation</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/924785e6aa5225c77c1b8b09caf65aef95a039cd"><code>924785e</code></a> verify-tests: make rustls-webpki a dev-dependency</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/0a919f6ac5912521add97911be525a194d6767fb"><code>0a919f6</code></a> Use as_chunks instead of chunks_exact</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d1cb0ee2e47b789848161be71186bdd17017c4da"><code>d1cb0ee</code></a> key_pair: default to ECDSA P-384</li>
+    <li>See full diff in <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.12">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rcgen&package-manager=cargo&previous-version=0.14.10&new-version=0.14.12)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-tls-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#75 · Bump tokio from 1.54.1 to 1.54.2](<https://github.com/Ise-Tom/Babel/pull/75>)
+
+**In review · Pending merge · CI: queued** · Head 044e98a
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [tokio](https://github.com/tokio-rs/tokio) from 1.54.1 to 1.54.2.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/tokio-rs/tokio/releases">tokio's releases</a>.</em></p>
+    <blockquote>
+    <h2>Tokio v1.54.2</h2>
+    <h1>1.54.2 (December 11th, 2026)</h1>
+    <h3>Fixed</h3>
+    <ul>
+    <li>rt: abort if dropping a caught panic payload panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8869">#8869</a>)</li>
+    <li>rt: handle panicking join wakers in task harness (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>)</li>
+    <li>rt: handle panicking <code>LocalSet</code> waker in <code>wake_by_val</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>)</li>
+    <li>rt: keep <code>current_thread</code> driver when a waker panics during park (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>)</li>
+    <li>rt: keep <code>JOIN_WAKER</code> consistent when replacing waker panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>)</li>
+    </ul>
+    <h3>Fixed (unstable)</h3>
+    <ul>
+    <li>io: release cancelled <code>io_uring</code> resources outside the ring lock (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8785">#8785</a>)</li>
+    <li>rt: fix <code>io_uring</code> shutdown errors (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8634">#8634</a>)</li>
+    </ul>
+    <p><a href="https://redirect.github.com/tokio-rs/tokio/issues/8634">#8634</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8634">tokio-rs/tokio#8634</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8785">#8785</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8785">tokio-rs/tokio#8785</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8867">tokio-rs/tokio#8867</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8868">tokio-rs/tokio#8868</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8869">#8869</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8869">tokio-rs/tokio#8869</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8870">tokio-rs/tokio#8870</a>
+    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8880">tokio-rs/tokio#8880</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/6eb667dfcfb290b906e40949bb2eccf27a6212fc"><code>6eb667d</code></a> chore: prepare Tokio v1.54.2 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8904">#8904</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/3236e2d32516fafcd08853c10db0d78b9ebc6d69"><code>3236e2d</code></a> Merge 'tokio-1.53.4' into 'tokio-1.54.x' (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8903">#8903</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/4184a654c19d0abd5e8a6ba5c8f1c4820b5acdb9"><code>4184a65</code></a> chore: prepare Tokio v1.53.4 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8902">#8902</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/8431ca2e312bc43544928059c1c1f032fa5e8e5e"><code>8431ca2</code></a> Merge 'tokio-1.51.7' into 'tokio-1.53.x' (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8901">#8901</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/f285e0215ffe334fe135fdfa0ed757a364de9ba6"><code>f285e02</code></a> chore: prepare Tokio v1.51.7 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8900">#8900</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/9d7d6cc42b1a70fc716d70f01670eee579245a5c"><code>9d7d6cc</code></a> ci: update serde_json in Cargo.lock (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8906">#8906</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/d4bd70649617552125439d94ed04304624f75d78"><code>d4bd706</code></a> rt: keep current_thread driver when a waker panics during park (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/65c329b2eee0eb62dec4754749f0f9cf30e5874b"><code>65c329b</code></a> rt: handle panicking <code>LocalSet</code> waker in <code>wake_by_val</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/9350ba3213cdb066b88c9327cd116da84c4f761e"><code>9350ba3</code></a> rt: handle panicking join wakers in task harness (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/82e70af0bf9c6cf5012461e9ac0dfcba179435d9"><code>82e70af</code></a> rt: keep JOIN_WAKER consistent when replacing waker panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/tokio-rs/tokio/compare/tokio-1.54.1...tokio-1.54.2">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=tokio&package-manager=cargo&previous-version=1.54.1&new-version=1.54.2)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-store-driver-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#74 · Bump ruff from 0.17.5 to 0.17.7](<https://github.com/Ise-Tom/Babel/pull/74>)
+
+**In review · Pending merge · CI: unknown** · Head 075546d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [ruff](https://github.com/astral-sh/ruff) from 0.17.5 to 0.17.7.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/releases">ruff's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.17.7</h2>
+    <h2>Release Notes</h2>
+    <p>Released on 2026-12-10.</p>
+    <h3>Preview features</h3>
+    <ul>
+    <li>Support PEP 723 inline script configuration (<a href="https://redirect.github.com/astral-sh/ruff/pull/29768">#29768</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30607">#30607</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30835">#30835</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30836">#30836</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30584">#30584</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30615">#30615</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30609">#30609</a>)</li>
+    <li>[<code>pedantic</code>] Implement <code>empty-percent-format-cell</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31156">#31156</a>)</li>
+    <li>[<code>pycodestyle</code>] Use the <code>indent-width</code> setting in <code>E111</code> and <code>E114</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/28305">#28305</a>)</li>
+    </ul>
+    <h3>Bug fixes</h3>
+    <ul>
+    <li>Escape diagnostic messages and paths in GitHub Actions and Azure Pipelines output (<a href="https://redirect.github.com/astral-sh/ruff/pull/30831">#30831</a>)</li>
+    <li>Fix unpacking operands in Python 3.15 dict comprehensions and generators (<a href="https://redirect.github.com/astral-sh/ruff/pull/30881">#30881</a>)</li>
+    <li>[<code>flake8-pie</code>] Preserve parentheses when simplifying nested dictionary unpacking (<code>PIE804</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30629">#30629</a>)</li>
+    <li>Reject invalid unpacking when only the left operand is parenthesized (<a href="https://redirect.github.com/astral-sh/ruff/pull/30889">#30889</a>)</li>
+    <li>Report missing parentheses around <code>yield</code> and generator expressions (<a href="https://redirect.github.com/astral-sh/ruff/pull/31192">#31192</a>)</li>
+    <li>Rescan after a file event queue overflow in <code>ruff check --watch</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31373">#31373</a>)</li>
+    <li>Retain global preview mode in Ruff settings and the server (<a href="https://redirect.github.com/astral-sh/ruff/pull/30576">#30576</a>)</li>
+    <li>[<code>ruff</code>] Skip unused suppression checks when a file fails to parse (<code>RUF100</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31422">#31422</a>)</li>
+    <li>Sort parser diagnostics before merging them with lexer errors (<a href="https://redirect.github.com/astral-sh/ruff/pull/31636">#31636</a>)</li>
+    <li>[<code>fastapi</code>] Don't depend on other fixes being applied (<code>FAST002</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29678">#29678</a>)</li>
+    <li>[<code>flake8-bugbear</code>] Detect jumps in nested branches (<code>B012</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30421">#30421</a>)</li>
+    <li>[<code>flake8-bugbear</code>] Preserve non-name exception expressions in fix (<code>B014</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31587">#31587</a>)</li>
+    <li>[<code>isort</code>] Ignore trailing comma when splitting aliased imports (<code>I001</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29693">#29693</a>)</li>
+    <li>[<code>pep8-naming</code>] Allow trailing underscores in class names (<code>N801</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31130">#31130</a>)</li>
+    <li>[<code>pydoclint</code>] Stop parsing parameters at unknown NumPy and Google section headings (<code>DOC102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30148">#30148</a>)</li>
+    <li>[<code>pyflakes</code>] Report loop variables in nested branches shadowing imports (<code>F402</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30937">#30937</a>)</li>
+    <li>[<code>pylint</code>] Allow <code>global</code> statements that skip an enclosing binding (<code>PLW0602</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29832">#29832</a>)</li>
+    <li>[<code>pylint</code>] Check additional comprehension clauses (<code>PLR1736</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30320">#30320</a>)</li>
+    <li>[<code>pylint</code>] Handle chained assignments in <code>eq-without-hash</code> (<code>PLW1641</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30991">#30991</a>)</li>
+    <li>[<code>ruff</code>] Honor <code>noqa</code> suppressions for <code>needless-else</code> (<code>RUF047</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29671">#29671</a>)</li>
+    <li>[<code>ruff</code>] Avoid flagging assignments inside <code>with</code> when the <code>yield</code> is outside (<code>RUF070</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31054">#31054</a>)</li>
+    <li>[<code>pylint</code>] Flag <code>from</code> imports that resolve to the current module (<code>PLW0406</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31034">#31034</a>)</li>
+    </ul>
+    <h3>Rule changes</h3>
+    <ul>
+    <li>
+    <p>Recognize <code>frozendict.fromkeys</code> as immutable (<code>B008</code>, <code>B039</code>, <code>RUF009</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30890">#30890</a>)</p>
+    </li>
+    <li>
+    <p>[<code>fastapi</code>] Avoid false positive for <code>Depends</code> shortcut (<code>FAST003</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30570">#30570</a>)</p>
+    </li>
+    <li>
+    <p>[<code>ruff</code>] Clarify that <code>invalid-rule-code</code> also applies to rule names (<code>RUF102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30657">#30657</a>)</p>
+    </li>
+    <li>
+    <p>Improve the names of 196 lint rules (<a href="https://redirect.github.com/astral-sh/ruff/pull/30465">#30465</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30471">#30471</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30475">#30475</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30476">#30476</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30477">#30477</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30479">#30479</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30482">#30482</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30544">#30544</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30660">#30660</a>)</p>
+    <!-- raw HTML omitted -->
+    <p>| Code       | Old name                                            | New name                                                |</p>
+    </li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md">ruff's changelog</a>.</em></p>
+    <blockquote>
+    <h2>0.17.7</h2>
+    <p>Released on 2026-12-10.</p>
+    <h3>Preview features</h3>
+    <ul>
+    <li>Support PEP 723 inline script configuration (<a href="https://redirect.github.com/astral-sh/ruff/pull/29768">#29768</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30607">#30607</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30835">#30835</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30836">#30836</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30584">#30584</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30615">#30615</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30609">#30609</a>)</li>
+    <li>[<code>pedantic</code>] Implement <code>empty-percent-format-cell</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31156">#31156</a>)</li>
+    <li>[<code>pycodestyle</code>] Use the <code>indent-width</code> setting in <code>E111</code> and <code>E114</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/28305">#28305</a>)</li>
+    </ul>
+    <h3>Bug fixes</h3>
+    <ul>
+    <li>Escape diagnostic messages and paths in GitHub Actions and Azure Pipelines output (<a href="https://redirect.github.com/astral-sh/ruff/pull/30831">#30831</a>)</li>
+    <li>Fix unpacking operands in Python 3.15 dict comprehensions and generators (<a href="https://redirect.github.com/astral-sh/ruff/pull/30881">#30881</a>)</li>
+    <li>[<code>flake8-pie</code>] Preserve parentheses when simplifying nested dictionary unpacking (<code>PIE804</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30629">#30629</a>)</li>
+    <li>Reject invalid unpacking when only the left operand is parenthesized (<a href="https://redirect.github.com/astral-sh/ruff/pull/30889">#30889</a>)</li>
+    <li>Report missing parentheses around <code>yield</code> and generator expressions (<a href="https://redirect.github.com/astral-sh/ruff/pull/31192">#31192</a>)</li>
+    <li>Rescan after a file event queue overflow in <code>ruff check --watch</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31373">#31373</a>)</li>
+    <li>Retain global preview mode in Ruff settings and the server (<a href="https://redirect.github.com/astral-sh/ruff/pull/30576">#30576</a>)</li>
+    <li>[<code>ruff</code>] Skip unused suppression checks when a file fails to parse (<code>RUF100</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31422">#31422</a>)</li>
+    <li>Sort parser diagnostics before merging them with lexer errors (<a href="https://redirect.github.com/astral-sh/ruff/pull/31636">#31636</a>)</li>
+    <li>[<code>fastapi</code>] Don't depend on other fixes being applied (<code>FAST002</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29678">#29678</a>)</li>
+    <li>[<code>flake8-bugbear</code>] Detect jumps in nested branches (<code>B012</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30421">#30421</a>)</li>
+    <li>[<code>flake8-bugbear</code>] Preserve non-name exception expressions in fix (<code>B014</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31587">#31587</a>)</li>
+    <li>[<code>isort</code>] Ignore trailing comma when splitting aliased imports (<code>I001</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29693">#29693</a>)</li>
+    <li>[<code>pep8-naming</code>] Allow trailing underscores in class names (<code>N801</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31130">#31130</a>)</li>
+    <li>[<code>pydoclint</code>] Stop parsing parameters at unknown NumPy and Google section headings (<code>DOC102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30148">#30148</a>)</li>
+    <li>[<code>pyflakes</code>] Report loop variables in nested branches shadowing imports (<code>F402</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30937">#30937</a>)</li>
+    <li>[<code>pylint</code>] Allow <code>global</code> statements that skip an enclosing binding (<code>PLW0602</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29832">#29832</a>)</li>
+    <li>[<code>pylint</code>] Check additional comprehension clauses (<code>PLR1736</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30320">#30320</a>)</li>
+    <li>[<code>pylint</code>] Handle chained assignments in <code>eq-without-hash</code> (<code>PLW1641</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30991">#30991</a>)</li>
+    <li>[<code>ruff</code>] Honor <code>noqa</code> suppressions for <code>needless-else</code> (<code>RUF047</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29671">#29671</a>)</li>
+    <li>[<code>ruff</code>] Avoid flagging assignments inside <code>with</code> when the <code>yield</code> is outside (<code>RUF070</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31054">#31054</a>)</li>
+    <li>[<code>pylint</code>] Flag <code>from</code> imports that resolve to the current module (<code>PLW0406</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31034">#3103
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#73 · Bump rustls from 0.23.46 to 0.23.49](<https://github.com/Ise-Tom/Babel/pull/73>)
+
+**In review · Pending merge · CI: queued** · Head 78484d1
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rustls](https://github.com/rustls/rustls) from 0.23.46 to 0.23.49.
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rustls/commit/b2228364e2f5165f81be82d9d1e8f871a22cf190"><code>b222836</code></a> Prepare 0.23.49</li>
+    <li><a href="https://github.com/rustls/rustls/commit/6a4044db00b50ffee1d649b7539e8188243a4556"><code>6a4044d</code></a> Send post-quantum and classical key shares by default</li>
+    <li><a href="https://github.com/rustls/rustls/commit/9b1559b35228fcb0618d8ccb0077030cee2e49a9"><code>9b1559b</code></a> Only send a hybrid's component key share if it is selected</li>
+    <li><a href="https://github.com/rustls/rustls/commit/9b810491440dd01f053f3d1926ceff2a99a4a65b"><code>9b81049</code></a> Introduce <code>client::KeyShareSelector</code> to control TLS1.3 key shares</li>
+    <li><a href="https://github.com/rustls/rustls/commit/ec630f6516e03ba39323fedf0f40a8a194e4fd58"><code>ec630f6</code></a> Allow the client to send several TLS1.3 key shares</li>
+    <li><a href="https://github.com/rustls/rustls/commit/94c230e9f55061dbceb5f7bd2bd05a27455b8968"><code>94c230e</code></a> Introduce <code>KeyShares</code> for the client's TLS1.3 key shares</li>
+    <li><a href="https://github.com/rustls/rustls/commit/563ddb0ec19f8c239b556460e6c8a2c7a9ea377c"><code>563ddb0</code></a> Reword <code>initial_key_share()</code></li>
+    <li><a href="https://github.com/rustls/rustls/commit/6944a303a1a236fd237e83ddf956768988df0f3c"><code>6944a30</code></a> Observe the key shares sent with the default providers</li>
+    <li><a href="https://github.com/rustls/rustls/commit/b56e665d7489527e50025979f3ab144116b79900"><code>b56e665</code></a> rustls-aws-lc-rs: add support for SECP384R1MLKEM1024</li>
+    <li><a href="https://github.com/rustls/rustls/commit/3631d896f5acd3ad0919444e64ae8526a73d65b2"><code>3631d89</code></a> bogo: alter comment on Resume-Server-OmitAllPSKsOnSecondClientHello</li>
+    <li>Additional commits viewable in <a href="https://github.com/rustls/rustls/compare/v/0.23.46...v/0.23.49">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rustls&package-manager=cargo&previous-version=0.23.46&new-version=0.23.49)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-tls-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#72 · Bump @types/node from 24.19.2 to 24.19.5 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/72>)
+
+**In review · Pending merge · CI: queued** · Head 85b1bb7
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node) from 24.19.2 to 24.19.5.
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li>See full diff in <a href="https://github.com/DefinitelyTyped/DefinitelyTyped/commits/HEAD/types/node">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@types/node&package-manager=npm_and_yarn&previous-version=24.19.2&new-version=24.19.5)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#71 · Bump eslint from 10.15.0 to 10.17.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/71>)
+
+**In review · Pending merge · CI: queued** · Head f64476d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [eslint](https://github.com/eslint/eslint) from 10.15.0 to 10.17.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/eslint/eslint/releases">eslint's releases</a>.</em></p>
+    <blockquote>
+    <h2>v10.17.0</h2>
+    <h2>Features</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/290ed4d276af2c263fb5dc3402bc7b6ec2749497"><code>290ed4d</code></a> feat: skip autofixes for rules suppressed in the suppressions file (<a href="https://redirect.github.com/eslint/eslint/issues/21358">#21358</a>) (sethamus)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/eb0edf1958bbc83d495c672bcc028dc7d285b7e4"><code>eb0edf1</code></a> feat: handle astral letters in <code>func-name-matching</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21498">#21498</a>) (sethamus)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/0360aa7980be6805660d9d3535e67758176a82ee"><code>0360aa7</code></a> feat: report <code>__proto__</code> in destructuring patterns in <code>no-proto</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21617">#21617</a>) (Pixel)</li>
+    </ul>
+    <h2>Bug Fixes</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/2bfbdbfac8be9ea3a1b7d625da0aeadf22fb7010"><code>2bfbdbf</code></a> fix: upgrade <code>eslint-scope</code> to version 9.1.3 (<a href="https://redirect.github.com/eslint/eslint/issues/21666">#21666</a>) (Francesco Trotta)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2fbb04e9ba3566eb7160cd16c24c7805c0c07e5a"><code>2fbb04e</code></a> fix: separate <code>return</code> from <code>super()</code> in <code>constructor-super</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21644">#21644</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/3ee1e0c428240313b13bb70177531379dd92ce3a"><code>3ee1e0c</code></a> fix: prevent ASI issues in <code>arrow-body-style</code> autofix (<a href="https://redirect.github.com/eslint/eslint/issues/21528">#21528</a>) (Valentin)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/bb05bb18430439b577566b26b3915437e1683d15"><code>bb05bb1</code></a> fix: capitalized-comments autofix for HTML-like comments (<a href="https://redirect.github.com/eslint/eslint/issues/21648">#21648</a>) (Santhosh D)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/f1c75b611d862eadbab514df967d67db7f2e2210"><code>f1c75b6</code></a> fix: support <code>JSON</code> callbacks in <code>no-invalid-this</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21634">#21634</a>) (xbinaryx)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/5eb4e484b362db288e27ba3c2414ac306687fedf"><code>5eb4e48</code></a> fix: include --no-inline-config and --quiet in cache validity (<a href="https://redirect.github.com/eslint/eslint/issues/21448">#21448</a>) (bhabishnu)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/1a62ad452b1d7e5aa7bd523ea5c8f438d8a3f3e0"><code>1a62ad4</code></a> fix: match AST node type selectors case-insensitively (<a href="https://redirect.github.com/eslint/eslint/issues/21603">#21603</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/305477f809ca9818d9d2b2c8647a6359b5d2b337"><code>305477f</code></a> fix: handle AccessorProperty in astUtils (<a href="https://redirect.github.com/eslint/eslint/issues/21609">#21609</a>) (Shakil Ur Rehman)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/87b3e190dcb197971e4dce7741e5b9bbbeeca5a9"><code>87b3e19</code></a> fix: keep outer comma in no-unused-vars arrow param suggestion (<a href="https://redirect.github.com/eslint/eslint/issues/21544">#21544</a>) (Valentin)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/26d59893aad873e703ddd8f0b9e477c821e2f55e"><code>26d5989</code></a> fix: show whole astral character in <code>no-useless-escape</code> message (<a href="https://redirect.github.com/eslint/eslint/issues/21367">#21367</a>) (xbinaryx)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/36b6342136e7bbaad7b413d9107d21041fb11593"><code>36b6342</code></a> fix: handle <code>new</code> expressions in <code>no-shadow</code> <code>ignoreOnInitialization</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21630">#21630</a>) (bytedoe)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/95897cf4d34b1b962ff798d7b6e9708e0f1c055e"><code>95897cf</code></a> fix: preserve TypeScript <code>declare</code> in <code>one-var</code> autofix (<a href="https://redirect.github.com/eslint/eslint/issues/21525">#21525</a>) (Valentin)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/5e60b7028196e39a290ba84f189244b4670e71aa"><code>5e60b70</code></a> fix: prevent unsafe <code>eqeqeq</code> autofix for <code>typeof</code> comparisons (<a href="https://redirect.github.com/eslint/eslint/issues/21616">#21616</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/8cdff472eda228ad2b3f98ec2f72f91f96cca74d"><code>8cdff47</code></a> fix: skip rule validation in inline comment when disabled with &quot;off&quot; (<a href="https://redirect.github.com/eslint/eslint/issues/21610">#21610</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2c0c468a24da9c2f634fa1f756842858c392e6ad"><code>2c0c468</code></a> fix: preserve arrays in languageOptions in Config#toJSON() (<a href="https://redirect.github.com/eslint/eslint/issues/21614">#21614</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/c4c286beb47941702f2f424aff7c54dd59e241e1"><code>c4c286b</code></a> fix: add missing semicolon in <code>logical-assignment-operators</code> autofix (<a href="https://redirect.github.com/eslint/eslint/issues/21604">#21604</a>) (Pixel)</li>
+    </ul>
+    <h2>Documentation</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/aada8abbce6371a87fbc4b21426d7b3eec3f97b2"><code>aada8ab</code></a> docs: add fundraising campaign banner to every page (<a href="https://redirect.github.com/eslint/eslint/issues/21662">#21662</a>) (Nicholas C. Zakas)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/b171ea54e78584480fed819f703d6d5e76aa0426"><code>b171ea5</code></a> docs: clarify <code>varsIgnorePattern</code> does not apply to global comments (<a href="https://redirect.github.com/eslint/eslint/issues/21646">#21646</a>) (Francesco Trotta)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/438aa9fd57d51f9b09c3d34ad5850c5b2d676329"><code>438aa9f</code></a> docs: preserve message placeholders in formatter examples (<a href="https://redirect.github.com/eslint/eslint/issues/21605">#21605</a>) (Pixel)</li>
+    </ul>
+    <h2>Chores</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/58a47acb02ff40c153f5b297849b0bb03042558c"><code>58a47ac</code></a> chore: align AI disclosure templates (<a href="https://redirect.github.com/eslint/eslint/issues/21656">#21656</a>) (Nicholas C. Zakas)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/fe57bdc2c384c888f74a5fd3a0c415758848d107"><code>fe57bdc</code></a> chore: update the default visitor keys in <code>Traverser</code> JSDoc (<a href="https://redirect.github.com/eslint/eslint/issues/21649">#21649</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/44d2716c39750ffe37f710bad6cac7107f6bfb9a"><code>44d2716</code></a> test: cover <code>SourceCode#getTokenBefore()</code> and <code>getTokensBefore()</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21643">#21643</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2b68d082ac8285475109cc616783ce643096967e"><code>2b68d08</code></a> chore: update ecosystem plugins (<a href="https://redirect.github.com/eslint/eslint/issues/21642">#21642</a>) (ESLint Bot)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2426fdb68c6b699cae0298dc4af229ba4ebac27e"><code>2426fdb</code></a> perf: merge only new config entries in rules and languageOptions (<a href="https://redirect.github.com/eslint/eslint/issues/21568">#21568</a>) (Christopher Buss)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/8f5174c30536b9eef15fad4251d9ed86f6693414"><code>8f5174c</code></a> chore: update <code>source-code</code> paths in <code>eslint.config.js</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21636">#21636</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/f68846ebf88101e298516d8eda9d387856099ddb"><code>f68846e</code></a> chore: update dependency <code>@​eslint/json</code> to ^2.1.2 (<a href="https://redirect.github.com/eslint/eslint/issues/21632">#21632</a>) (renovate[bot])</li>
+    <li><a href="https://github.com/eslint/eslint/commit/7c37fd625763ad25ec550e009a0515a287623624"><code>7c37fd6</code></a> ci: update <code>source-code</code> path in labeler (<a href="https://redirect.github.com/eslint/eslint/issues/21612">#21612</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/ad67ce7b42a8c6c76ea3c54fff304d98f1e32505"><code>ad67ce7</code></a> test: fix <code>getFirstTokens</code> type assertions (<a href="https://redirect.github.com/eslint/eslint/issues/21627">#21627</a>) (electrohyun)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/cff5495fe9b9086ade5b2bf75562cd473a8734df"><code>cff5495</code></a> perf: store the token index map in a typed array (<a href="https://redirect.github.com/eslint/eslint/issues/21555">#21555</a>) (Nicholas C. Zakas)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/a05e245adf44ef937a1233d9640cf8f73ededf39"><code>a05e245</code></a> chore: update team data url (<a href="https://redirect.github.com/eslint/eslint/issues/21628">#21628</a>) (Percy Ma)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/becfc826a9d5396b3f14c7542f035d5a82b81c56"><code>becfc82</code></a> chore: update ecosystem plugins (<a href="https://redirect.github.com/eslint/eslint/issues/21611">#21611</a>) (ESLint Bot)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/b70eefa6900a5c35851505a784aab902c4b2ddff"><code>b70eefa</code></a> ci: bump github/codeql-action from 4.39.4 to 4.39.5 (<a href="https://redirect.github.com/eslint/eslint/issues/21599">#21599</a>) (dependabot[bot])</li>
+    </ul>
+    <h2>v10.16.0</h2>
+    <h2>Features</h2>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/7fff57a48b472ca12981997cd57bbb381feb970c"><code>7fff57a</code></a> feat: add suggestions to <code>no-new-native-nonconstructor</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21576">#21576</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/14e35339d568f8ec86ca10f726fc1d8c1b9e5658"><code>14e3533</code></a> feat: suggest comparing with both <code>null</code> and <code>undefined</code> in <code>eqeqeq</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21577">#21577</a>) (Pixel)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/0e2a43144ede45e690732110462ee196b25c46e6"><code>0e2a431</code></a> feat: handle <code>TSImportEqualsDeclaration</code> type imports in <code>no-shadow</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21564">#21564</a>) (Lê Văn Xuân Hoàn)</li>
+    <li><a href="https://github.com/eslint/eslint/commit/a6b2c6d5c16fe30075f40838e0ef0f9cb34d9f38"><code>a6b2c6d</code></a> feat: add suggestions to <code>no-eq-null</code> (<a href="https://redirect.github.com/eslint/eslint/issues/21512">#21512</a>) (Pixel)</li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/eslint/eslint/commit/730fb46b00b2ab6dc1b977b685972d8b6389950a"><code>730fb46</code></a> 10.17.0</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2199821eb47eca631b4cc02d6902565ca203892d"><code>2199821</code></a> Build: changelog update for 10.17.0</li>
+    <li><a href="https://github.com/eslint/eslint/commit/2bfbdbfac8be9ea3a1b7d625da0aeadf22fb7010"><code>2bfbdbf</code></a> fix: upgrade <code>eslint-scope</code> to version 9.1.3 
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#70 · Bump @playwright/test from 1.65.1 to 1.66.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/70>)
+
+**In review · Pending merge · CI: queued** · Head 4f4d66d
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@playwright/test](https://github.com/microsoft/playwright) from 1.65.1 to 1.66.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/microsoft/playwright/releases">@​playwright/test's releases</a>.</em></p>
+    <blockquote>
+    <h2>v1.66.0</h2>
+    <h2>🔁 More control over retries</h2>
+    <p><a href="https://playwright.dev/docs/api/class-testconfig#test-config-retries">testConfig.retries</a>, <a href="https://playwright.dev/docs/api/class-testproject#test-project-retries">testProject.retries</a> and the <code>retries</code> option of <a href="https://playwright.dev/docs/api/class-test#test-describe-configure">test.describe.configure()</a> now accept a list of rules that set the number of retries based on the error message. The largest matching <code>count</code> applies, and the latest failed attempt decides which rules match:</p>
+    <pre lang="js"><code>// playwright.config.ts
+    import { defineConfig } from '@playwright/test';
+    <p>export default defineConfig({<br />
+    retries: [<br />
+    { count: 1 },<br />
+    { count: 3, condition: /Target crashed|worker process exited unexpectedly/ },<br />
+    ],<br />
+    });<br />
+    </code></pre></p>
+    <p>New <code>'deferred'</code> value for <a href="https://playwright.dev/docs/api/class-testconfig#test-config-retry-strategy">testConfig.retryStrategy</a> queues retries after tests that have not yet run. Unlike <code>'isolated'</code>, deferred retries can run in parallel, up to the configured worker limit:</p>
+    <pre lang="js"><code>// playwright.config.ts
+    import { defineConfig } from '@playwright/test';
+    <p>export default defineConfig({<br />
+    retries: 2,<br />
+    retryStrategy: 'deferred',<br />
+    });<br />
+    </code></pre></p>
+    <p>Learn more about <a href="https://playwright.dev/docs/test-retries#conditional-retries">conditional retries</a> and <a href="https://playwright.dev/docs/test-retries#retry-strategy">retry strategies</a>.</p>
+    <h2>🌐 Project-specific web servers</h2>
+    <p>New <a href="https://playwright.dev/docs/api/class-testproject#test-project-web-server">testProject.webServer</a> starts a server only when its project, or a project that depends on it, is selected. Servers configured at the top level still start for the whole run:</p>
+    <pre lang="js"><code>// playwright.config.ts
+    import { defineConfig } from '@playwright/test';
+    <p>export default defineConfig({<br />
+    projects: [<br />
+    {<br />
+    name: 'local',<br />
+    webServer: {<br />
+    command: 'npm run start',<br />
+    url: 'http://localhost:3000',<br />
+    reuseExistingServer: !process.env.CI,<br />
+    },<br />
+    use: { baseURL: 'http://localhost:3000' },<br />
+    },<br />
+    &lt;/tr&gt;&lt;/table&gt;<br />
+    </code></pre></p>
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/microsoft/playwright/commit/3c14ce782706e0a5c474a7034e5eafbd4fe0b7a4"><code>3c14ce7</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44657">#44657</a>): feat(chromium): roll to 160.0.8195.19</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/41de39db8b6eddf5edf44b211d08af9bf179b668"><code>41de39d</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44652">#44652</a>): fix(routing): match encoded literals in URL globs</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/e50c7fa87b0df1dbf8820faf259faaaa843cb3bb"><code>e50c7fa</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44640">#44640</a>): devops: keep the Docker Node.js version in the NODE_VERS...</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/d24797a4fda55a884903b1e7881127ad62958ff0"><code>d24797a</code></a> docs: release notes for v1.66 (<a href="https://redirect.github.com/microsoft/playwright/issues/44633">#44633</a>)</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/19f4b9912045209c05df31d28834e166a1531331"><code>19f4b99</code></a> chore: mark v1.66.0</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/29b1028174c0ccb9654d2353504b0bf101b4e871"><code>29b1028</code></a> feat(firefox): roll to r1586 (<a href="https://redirect.github.com/microsoft/playwright/issues/44632">#44632</a>)</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/01d957d00167a1b8c6f43c90299e804747facca1"><code>01d957d</code></a> feat(mcp): include service worker console messages and requests (<a href="https://redirect.github.com/microsoft/playwright/issues/44622">#44622</a>)</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/773a9ad4fd58eb3ff211882dc90365619cc7ea6b"><code>773a9ad</code></a> fix(html-reporter): preserve attachment links on repeated steps (<a href="https://redirect.github.com/microsoft/playwright/issues/44616">#44616</a>)</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/623c32759321970077838b966d5a0cd35343dbd1"><code>623c327</code></a> fix(dashboard): release held keys when interaction ends (<a href="https://redirect.github.com/microsoft/playwright/issues/44555">#44555</a>)</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/dae625a2c20dceffb02c87c720de416fae04b8b8"><code>dae625a</code></a> fix(console): send service worker messages to page listeners (<a href="https://redirect.github.com/microsoft/playwright/issues/44624">#44624</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/microsoft/playwright/compare/v1.65.1...v1.66.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@playwright/test&package-manager=npm_and_yarn&previous-version=1.65.1&new-version=1.66.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#69 · Bump rcgen from 0.14.10 to 0.14.12 in /fuzz](<https://github.com/Ise-Tom/Babel/pull/69>)
+
+**In review · Pending merge · CI: in\_progress** · Head 4a069f1
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [rcgen](https://github.com/rustls/rcgen) from 0.14.10 to 0.14.12.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/rustls/rcgen/releases">rcgen's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.14.12</h2>
+    <ul>
+    <li>Support ML-DSA PKCS#8 key import.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Backport ML-DSA PKCS#8 improvements, prepare 0.14.12 by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/471">rustls/rcgen#471</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.11...v0.14.12">https://github.com/rustls/rcgen/compare/v0.14.11...v0.14.12</a></p>
+    <h2>0.14.11</h2>
+    <ul>
+    <li>Switch <code>KeyPair::generate()</code> to use <code>PKCS_ECDSA_P384_SHA384</code> instead of <code>PKCS_ECDSA_P256_SHA256</code>.</li>
+    </ul>
+    <h2>What's Changed</h2>
+    <ul>
+    <li>Prepare 0.14.11, backport p-384 by default preference by <a href="https://github.com/cpu"><code>@​cpu</code></a> in <a href="https://redirect.github.com/rustls/rcgen/pull/465">rustls/rcgen#465</a></li>
+    </ul>
+    <p><strong>Full Changelog</strong>: <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11">https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.11</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/rustls/rcgen/commit/40602321e124d9d559defcd2a38106305991714d"><code>4060232</code></a> Cargo: v0.14.11 -&gt; 0.14.12</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/f9facf403235d410d71567e66fba3e0ddcf83f4b"><code>f9facf4</code></a> key_pair: support PKCS#8 ML-DSA w/ KeyPair::try_from</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/7138177732a8814e170ed196279b3848a819ad2f"><code>7138177</code></a> key_pair: rename key to der in KeyPair::try_from</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d2ba3ee03db831c0dad50a52e261ba02242e80ef"><code>d2ba3ee</code></a> key_pair: borrow PKCS#8 DER during parsing</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/36fec81e695dbc59257bd11f18d1cc54cf812f13"><code>36fec81</code></a> key_pair: support ML-DSA PKCS#8 key imports</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/193a2600586cf524dd9a2a80d8addd8837c9c85c"><code>193a260</code></a> Cargo: v0.14.10 -&gt; 0.14.11</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/17fb1dbd4223b9eba1392fcb6fb4ff5ec5a5a99a"><code>17fb1db</code></a> extension: drop let_unit_value expectation</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/924785e6aa5225c77c1b8b09caf65aef95a039cd"><code>924785e</code></a> verify-tests: make rustls-webpki a dev-dependency</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/0a919f6ac5912521add97911be525a194d6767fb"><code>0a919f6</code></a> Use as_chunks instead of chunks_exact</li>
+    <li><a href="https://github.com/rustls/rcgen/commit/d1cb0ee2e47b789848161be71186bdd17017c4da"><code>d1cb0ee</code></a> key_pair: default to ECDSA P-384</li>
+    <li>See full diff in <a href="https://github.com/rustls/rcgen/compare/v0.14.10...v0.14.12">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=rcgen&package-manager=cargo&previous-version=0.14.10&new-version=0.14.12)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- fuzz/Cargo.lock
+- fuzz/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 
 ## Phase 00
