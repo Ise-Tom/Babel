@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-15T16:49:29\+01:00.
+GitHub metadata checked: 2026-12-15T16:49:59\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -162,7 +162,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#76 · Bump rcgen from 0.14.10 to 0.14.12](<https://github.com/Ise-Tom/Babel/pull/76>)
 
-**In review · Pending merge · CI: queued** · Head a09d1ee
+**In review · Pending merge · CI: in\_progress** · Head a09d1ee
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -456,7 +456,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#73 · Bump rustls from 0.23.46 to 0.23.49](<https://github.com/Ise-Tom/Babel/pull/73>)
 
-**In review · Pending merge · CI: in\_progress** · Head 78484d1
+**In review · Pending merge · CI: queued** · Head 78484d1
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -663,7 +663,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#70 · Bump @playwright/test from 1.65.1 to 1.66.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/70>)
 
-**In review · Pending merge · CI: in\_progress** · Head 4f4d66d
+**In review · Pending merge · CI: queued** · Head 4f4d66d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -771,7 +771,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#69 · Bump rcgen from 0.14.10 to 0.14.12 in /fuzz](<https://github.com/Ise-Tom/Babel/pull/69>)
 
-**In review · Pending merge · CI: queued** · Head 4a069f1
+**In review · Pending merge · CI: success** · Head 4a069f1
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
