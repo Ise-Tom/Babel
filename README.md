@@ -51,13 +51,13 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-15T16:49:59\+01:00.
+GitHub metadata checked: 2026-12-15T16:50:29\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#77 · Bump getrandom from 0.4.3 to 0.4.4](<https://github.com/Ise-Tom/Babel/pull/77>)
 
-**In review · Pending merge · CI: queued** · Head f265419
+**In review · Pending merge · CI: in\_progress** · Head f265419
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -249,7 +249,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#75 · Bump tokio from 1.54.1 to 1.54.2](<https://github.com/Ise-Tom/Babel/pull/75>)
 
-**In review · Pending merge · CI: in\_progress** · Head 044e98a
+**In review · Pending merge · CI: success** · Head 044e98a
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -340,7 +340,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#74 · Bump ruff from 0.17.5 to 0.17.7](<https://github.com/Ise-Tom/Babel/pull/74>)
 
-**In review · Pending merge · CI: unknown** · Head 075546d
+**In review · Pending merge · CI: in\_progress** · Head 075546d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -456,7 +456,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#73 · Bump rustls from 0.23.46 to 0.23.49](<https://github.com/Ise-Tom/Babel/pull/73>)
 
-**In review · Pending merge · CI: queued** · Head 78484d1
+**In review · Pending merge · CI: failure** · Head 78484d1
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -663,7 +663,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#70 · Bump @playwright/test from 1.65.1 to 1.66.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/70>)
 
-**In review · Pending merge · CI: queued** · Head 4f4d66d
+**In review · Pending merge · CI: success** · Head 4f4d66d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
