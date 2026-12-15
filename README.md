@@ -51,7 +51,7 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-15T16:51:03\+01:00.
+GitHub metadata checked: 2026-12-15T16:52:15\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
@@ -162,7 +162,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#76 · Bump rcgen from 0.14.10 to 0.14.12](<https://github.com/Ise-Tom/Babel/pull/76>)
 
-**In review · Pending merge · CI: in\_progress** · Head a09d1ee
+**In review · Pending merge · CI: success** · Head a09d1ee
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -340,7 +340,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#74 · Bump ruff from 0.17.5 to 0.17.7](<https://github.com/Ise-Tom/Babel/pull/74>)
 
-**In review · Pending merge · CI: in\_progress** · Head 075546d
+**In review · Pending merge · CI: success** · Head 075546d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
@@ -572,7 +572,7 @@ No structured work increment delta was imported; inspect the description/files.
 
 ### [\#71 · Bump eslint from 10.15.0 to 10.17.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/71>)
 
-**In review · Pending merge · CI: in\_progress** · Head f64476d
+**In review · Pending merge · CI: success** · Head f64476d
 
 <details>
 <summary>Description, changed files and proposed progress</summary>
