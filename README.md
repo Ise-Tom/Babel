@@ -51,9 +51,9 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-18T13:58:16\+01:00.
+GitHub metadata checked: 2026-12-18T14:01:52\+01:00.
 
-**Current main CI: in\_progress.** A failed build is shown here; it does not qualify a public deployment or product release.
+**Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
 
 ### [\#77 · Bump getrandom from 0.4.3 to 0.4.4](<https://github.com/Ise-Tom/Babel/pull/77>)
 
