@@ -51,9 +51,282 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-22T16:45:06\+01:00.
+GitHub metadata checked: 2026-12-22T16:45:56\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#81 · Bump ruff from 0.17.5 to 0.17.8](<https://github.com/Ise-Tom/Babel/pull/81>)
+
+**In review · Pending merge · CI: queued** · Head 4ed0421
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [ruff](https://github.com/astral-sh/ruff) from 0.17.5 to 0.17.8.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/releases">ruff's releases</a>.</em></p>
+    <blockquote>
+    <h2>0.17.8</h2>
+    <h2>Release Notes</h2>
+    <p>Released on 2026-12-17.</p>
+    <h3>Preview features</h3>
+    <ul>
+    <li>
+    <p>Update categories of 224 rules (<a href="https://redirect.github.com/astral-sh/ruff/pull/31689">#31689</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31690">#31690</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31694">#31694</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31695">#31695</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31697">#31697</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31698">#31698</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31700">#31700</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31701">#31701</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31734">#31734</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31735">#31735</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31756">#31756</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31758">#31758</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31760">#31760</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31831">#31831</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31832">#31832</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31839">#31839</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31894">#31894</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31897">#31897</a>)</p>
+    <p>The following rules are now enabled by default:</p>
+    <!-- raw HTML omitted -->
+    <ul>
+    <li><code>not-in-test</code> (<code>E713</code>)</li>
+    <li><code>not-is-test</code> (<code>E714</code>)</li>
+    <li><code>unexpected-special-method-signature</code> (<code>PLE0302</code>)</li>
+    <li><code>unspecified-encoding</code> (<code>PLW1514</code>) for targets before Python 3.15</li>
+    <li><code>pytest-extraneous-scope-function</code> (<code>PT003</code>)</li>
+    <li><code>path-constructor-current-directory</code> (<code>PTH201</code>)</li>
+    <li><code>unclear-boolean-precedence</code> (<code>RUF021</code>)</li>
+    <li><code>noqa-comments</code> (<code>RUF105</code>)</li>
+    <li><code>rule-codes-in-selectors</code> (<code>RUF201</code>)</li>
+    <li><code>suspicious-mktemp-usage</code> (<code>S306</code>)</li>
+    <li><code>suspicious-unverified-context-usage</code> (<code>S323</code>)</li>
+    <li><code>suspicious-telnetlib-import</code> (<code>S401</code>)</li>
+    <li><code>request-with-no-cert-validation</code> (<code>S501</code>)</li>
+    <li><code>ssl-insecure-version</code> (<code>S502</code>)</li>
+    <li><code>ssl-with-bad-defaults</code> (<code>S503</code>)</li>
+    <li><code>ssl-with-no-version</code> (<code>S504</code>)</li>
+    <li><code>weak-cryptographic-key</code> (<code>S505</code>)</li>
+    <li><code>unsafe-yaml-load</code> (<code>S506</code>)</li>
+    <li><code>ssh-no-host-key-verification</code> (<code>S507</code>)</li>
+    <li><code>snmp-insecure-version</code> (<code>S508</code>)</li>
+    <li><code>snmp-weak-cryptography</code> (<code>S509</code>)</li>
+    <li><code>dict-get-with-none-default</code> (<code>SIM910</code>)</li>
+    <li><code>functional-typed-dict</code> (<code>UP013</code>)</li>
+    <li><code>redundant-open-modes</code> (<code>UP015</code>)</li>
+    </ul>
+    <!-- raw HTML omitted -->
+    <p>The following rules are no longer enabled by default:</p>
+    <!-- raw HTML omitted -->
+    <ul>
+    <li><code>django-model-without-dunder-str</code> (<code>DJ008</code>)</li>
+    <li><code>pandas-use-of-dot-is-null</code> (<code>PD003</code>)</li>
+    <li><code>pandas-use-of-dot-not-null</code> (<code>PD004</code>)</li>
+    <li><code>useless-import-alias</code> (<code>PLC0414</code>)</li>
+    </ul>
+    </li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md">ruff's changelog</a>.</em></p>
+    <blockquote>
+    <h2>0.17.8</h2>
+    <p>Released on 2026-12-17.</p>
+    <h3>Preview features</h3>
+    <ul>
+    <li>
+    <p>Update categories of 224 rules (<a href="https://redirect.github.com/astral-sh/ruff/pull/31689">#31689</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31690">#31690</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31694">#31694</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31695">#31695</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31697">#31697</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31698">#31698</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31700">#31700</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31701">#31701</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31734">#31734</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31735">#31735</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31756">#31756</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31758">#31758</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31760">#31760</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31831">#31831</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31832">#31832</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31839">#31839</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31894">#31894</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/31897">#31897</a>)</p>
+    <p>The following rules are now enabled by default:</p>
+    <!-- raw HTML omitted -->
+    <ul>
+    <li><code>not-in-test</code> (<code>E713</code>)</li>
+    <li><code>not-is-test</code> (<code>E714</code>)</li>
+    <li><code>unexpected-special-method-signature</code> (<code>PLE0302</code>)</li>
+    <li><code>unspecified-encoding</code> (<code>PLW1514</code>) for targets before Python 3.15</li>
+    <li><code>pytest-extraneous-scope-function</code> (<code>PT003</code>)</li>
+    <li><code>path-constructor-current-directory</code> (<code>PTH201</code>)</li>
+    <li><code>unclear-boolean-precedence</code> (<code>RUF021</code>)</li>
+    <li><code>noqa-comments</code> (<code>RUF105</code>)</li>
+    <li><code>rule-codes-in-selectors</code> (<code>RUF201</code>)</li>
+    <li><code>suspicious-mktemp-usage</code> (<code>S306</code>)</li>
+    <li><code>suspicious-unverified-context-usage</code> (<code>S323</code>)</li>
+    <li><code>suspicious-telnetlib-import</code> (<code>S401</code>)</li>
+    <li><code>request-with-no-cert-validation</code> (<code>S501</code>)</li>
+    <li><code>ssl-insecure-version</code> (<code>S502</code>)</li>
+    <li><code>ssl-with-bad-defaults</code> (<code>S503</code>)</li>
+    <li><code>ssl-with-no-version</code> (<code>S504</code>)</li>
+    <li><code>weak-cryptographic-key</code> (<code>S505</code>)</li>
+    <li><code>unsafe-yaml-load</code> (<code>S506</code>)</li>
+    <li><code>ssh-no-host-key-verification</code> (<code>S507</code>)</li>
+    <li><code>snmp-insecure-version</code> (<code>S508</code>)</li>
+    <li><code>snmp-weak-cryptography</code> (<code>S509</code>)</li>
+    <li><code>dict-get-with-none-default</code> (<code>SIM910</code>)</li>
+    <li><code>functional-typed-dict</code> (<code>UP013</code>)</li>
+    <li><code>redundant-open-modes</code> (<code>UP015</code>)</li>
+    </ul>
+    <!-- raw HTML omitted -->
+    <p>The following rules are no longer enabled by default:</p>
+    <!-- raw HTML omitted -->
+    <ul>
+    <li><code>django-model-without-dunder-str</code> (<code>DJ008</code>)</li>
+    <li><code>pandas-use-of-dot-is-null</code> (<code>PD003</code>)</li>
+    <li><code>pandas-use-of-dot-not-null</code> (<code>PD004</code>)</li>
+    <li><code>useless-import-alias</code> (<code>PLC0414</code>)</li>
+    <li><code>pytest-parameter-with-default-value</code> (<code>PT028</code>)</li>
+    </ul>
+    </li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/astral-sh/ruff/commit/9c57bfb5156c57d704518ceee4fbbc39545a5ace"><code>9c57bfb</code></a> Bump version to 0.17.8 (<a href="https://redirect.github.com/astral-sh/ruff/issues/31995">#31995</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/dd398243b2e47cb50d77372cb0fd0e26cd56aeb8"><code>dd39824</code></a> [ty] Load sorted baseline paths in bulk (<a href="https://redirect.github.com/astral-sh/ruff/issues/31992">#31992</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/456600bdffb330b062ae26a329ca93990002c3be"><code>456600b</code></a> [ty] Explain why we check the top materialization first (<a href="https://redirect.github.com/astral-sh/ruff/issues/31996">#31996</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/63e79f09584a1a42790b4022d0127492f6b6bd33"><code>63e79f0</code></a> Simplify comment placement using shared parser tokens (<a href="https://redirect.github.com/astral-sh/ruff/issues/31989">#31989</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/d5729dcbfc9b8dbf1711909d792fa80e04ee8f10"><code>d5729dc</code></a> Avoid rescanning comprehension filters when placing comments (<a href="https://redirect.github.com/astral-sh/ruff/issues/31981">#31981</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/2152287ff1dd1bb2549d89f35bafda12f5aa87dc"><code>2152287</code></a> Reuse parser tokens to place comments around names and strings (<a href="https://redirect.github.com/astral-sh/ruff/issues/31980">#31980</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/3114cbf72dd748127c7242fa5b2c402927522866"><code>3114cbf</code></a> Avoid quadratic comment placement by sharing parser tokens (<a href="https://redirect.github.com/astral-sh/ruff/issues/31976">#31976</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/83da65fb914f853d76e96fba73e6fb6a3927665c"><code>83da65f</code></a> [ty] Check the top materialization against the original type first (<a href="https://redirect.github.com/astral-sh/ruff/issues/31991">#31991</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/3d4d1edd74cc1e440db544b5934f2248bcec8564"><code>3d4d1ed</code></a> [ty] Advanced narrowing of <code>type[T]</code> with a union-bounded <code>T</code> (<a href="https://redirect.github.com/astral-sh/ruff/issues/31982">#31982</a>)</li>
+    <li><a href="https://github.com/astral-sh/ruff/commit/aa676e180b046a064628798a3796b4885df57c17"><code>aa676e1</code></a> Fix unresolved deltas in PR security review checkouts (<a href="https://redirect.github.com/astral-sh/ruff/issues/31986">#31986</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/astral-sh/ruff/compare/0.17.5...0.17.8">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=ruff&package-manager=pip&previous-version=0.17.5&new-version=0.17.8)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#80 · Bump mypy from 2.4.1 to 2.5.0](<https://github.com/Ise-Tom/Babel/pull/80>)
+
+**In review · Pending merge · CI: in\_progress** · Head 86791fe
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [mypy](https://github.com/python/mypy) from 2.4.1 to 2.5.0.
+    <details>
+    <summary>Changelog</summary>
+    <p><em>Sourced from <a href="https://github.com/python/mypy/blob/master/CHANGELOG.md">mypy's changelog</a>.</em></p>
+    <blockquote>
+    <h1>Mypy Release Notes</h1>
+    <h2>Next Release</h2>
+    <h3>Drop Support for Python 3.10</h3>
+    <p>Mypy no longer supports running with Python 3.10, which has reached end of life.
+    When running mypy with Python 3.11+, it is still possible to type check code
+    that needs to support Python 3.10 with the <code>--python-version 3.10</code> argument.
+    Support for this will be dropped in the first half of 2027!</p>
+    <p>Contributed by Marc Mueller (PR <a href="https://redirect.github.com/python/mypy/pull/22658">22658</a>).</p>
+    <h2>Mypy 2.5</h2>
+    <p>We've just uploaded mypy 2.5.0 to the Python Package Index (<a href="https://pypi.org/project/mypy/">PyPI</a>).
+    Mypy is a static type checker for Python. This release includes new features, performance
+    improvements and bug fixes. You can install it as follows:</p>
+    <pre><code>python3 -m pip install -U mypy
+    </code></pre>
+    <p>You can read the full documentation for this release on <a href="http://mypy.readthedocs.io">Read the Docs</a>.</p>
+    <h3>Upcoming Removal of Legacy JSON Cache Format</h3>
+    <p>The JSON cache format (<code>--no-fixed-format-cache</code>) will be removed in a future
+    mypy release. We recommend that you switch to the fixed format cache as soon
+    as possible and report any issues in the <a href="https://github.com/python/mypy/issues">mypy issue tracker</a>.</p>
+    <h3>Improved Generic Type Inference</h3>
+    <p>Mypy now uses both the types of the arguments and the expected result type
+    when inferring type arguments for a generic call. Previously, the expected
+    result type could cause mypy to infer a type that was too broad for the
+    arguments. This matters for invariant types such as <code>list</code>. In the example
+    below, mypy infers <code>Derived</code> as the type argument to <code>first()</code> and accepts the
+    assignment to <code>Base[int]</code>.</p>
+    <pre lang="python"><code>class Base[T]: ...
+    class Derived(Base[int]): ...
+    <p>def first[T](<a href="https://github.com/python/mypy/blob/master/items">https://github.com/python/mypy/blob/master/items</a>: list[T]) -&gt; T:
+    return items[0]</p>
+    <p>items: list[Derived] = [Derived()]
+    result: Base[int]
+    result = first(items)
+    reveal_type(result)  # Derived
+    </code></pre></p>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/python/mypy/commit/f3fedbcd65d9552b0027ef959ee1633d8b5624c7"><code>f3fedbc</code></a> Update 2.5 changelog to include cherry-picks (<a href="https://redirect.github.com/python/mypy/issues/22652">#22652</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/734d6549944675eacee2c2d9efd9c9cbda95f978"><code>734d654</code></a> Remove +dev from version</li>
+    <li><a href="https://github.com/python/mypy/commit/f294b9af2bcde43b8092f395ba3848335223adcf"><code>f294b9a</code></a> [mypyc] Don't evaluate rvalue twice in specialized <strong>setitem</strong> (<a href="https://redirect.github.com/python/mypy/issues/22597">#22597</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/8d036119740aae4721a08d943427c2e26e5e332a"><code>8d03611</code></a> [mypyc] Fix double evaluation in four contexts (<a href="https://redirect.github.com/python/mypy/issues/22596">#22596</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/2d42741f0bee005e84bd8fdef3cd050a2e5220df"><code>2d42741</code></a> Various updates to 2.5 changelog (<a href="https://redirect.github.com/python/mypy/issues/22645">#22645</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/0dd09b518f5be11148ca1626c5fa937e0656079a"><code>0dd09b5</code></a> Add 2.5 release changelog (<a href="https://redirect.github.com/python/mypy/issues/22623">#22623</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/7830eb35f4b3cad6a01c283891be91daf084d029"><code>7830eb3</code></a> Replace orjson with meteorjson (<a href="https://redirect.github.com/python/mypy/issues/22620">#22620</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/48f345954a44212d653bdbfa3d41c01bc0d25409"><code>48f3459</code></a> [mypyc] Fix memory safety bugs in librt.strings.BytesWriter (<a href="https://redirect.github.com/python/mypy/issues/22463">#22463</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/6e41e625d30c79e37b8a79435942fa4ec13fd015"><code>6e41e62</code></a> Narrow types only if they match after removing last known values (<a href="https://redirect.github.com/python/mypy/issues/22582">#22582</a>)</li>
+    <li><a href="https://github.com/python/mypy/commit/d91af48fccf0678deb5cd3b922034019a0509e7c"><code>d91af48</code></a> [mypyc] Fix exception chaining when adding a traceback entry fails (<a href="https://redirect.github.com/python/mypy/issues/22462">#22462</a>)</li>
+    <li>Additional commits viewable in <a href="https://github.com/python/mypy/compare/v2.4.1...v2.5.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=mypy&package-manager=pip&previous-version=2.4.1&new-version=2.5.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- requirements-ci.in
+- requirements-ci.txt
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 ### [\#79 · Bump @playwright/test from 1.65.1 to 1.66.1 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/79>)
 
@@ -516,122 +789,6 @@ No structured work increment delta was imported; inspect the description/files.
 
 - Cargo.lock
 - native/babel-store-driver-lab/Cargo.toml
-
-No structured work increment delta was imported; inspect the description/files.
-
-
-</details>
-
-### [\#74 · Bump ruff from 0.17.5 to 0.17.7](<https://github.com/Ise-Tom/Babel/pull/74>)
-
-**In review · Pending merge · CI: success** · Head 075546d
-
-<details>
-<summary>Description, changed files and proposed progress</summary>
-
-**PR description (untrusted text):**
-
-    Bumps [ruff](https://github.com/astral-sh/ruff) from 0.17.5 to 0.17.7.
-    <details>
-    <summary>Release notes</summary>
-    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/releases">ruff's releases</a>.</em></p>
-    <blockquote>
-    <h2>0.17.7</h2>
-    <h2>Release Notes</h2>
-    <p>Released on 2026-12-10.</p>
-    <h3>Preview features</h3>
-    <ul>
-    <li>Support PEP 723 inline script configuration (<a href="https://redirect.github.com/astral-sh/ruff/pull/29768">#29768</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30607">#30607</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30835">#30835</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30836">#30836</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30584">#30584</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30615">#30615</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30609">#30609</a>)</li>
-    <li>[<code>pedantic</code>] Implement <code>empty-percent-format-cell</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31156">#31156</a>)</li>
-    <li>[<code>pycodestyle</code>] Use the <code>indent-width</code> setting in <code>E111</code> and <code>E114</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/28305">#28305</a>)</li>
-    </ul>
-    <h3>Bug fixes</h3>
-    <ul>
-    <li>Escape diagnostic messages and paths in GitHub Actions and Azure Pipelines output (<a href="https://redirect.github.com/astral-sh/ruff/pull/30831">#30831</a>)</li>
-    <li>Fix unpacking operands in Python 3.15 dict comprehensions and generators (<a href="https://redirect.github.com/astral-sh/ruff/pull/30881">#30881</a>)</li>
-    <li>[<code>flake8-pie</code>] Preserve parentheses when simplifying nested dictionary unpacking (<code>PIE804</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30629">#30629</a>)</li>
-    <li>Reject invalid unpacking when only the left operand is parenthesized (<a href="https://redirect.github.com/astral-sh/ruff/pull/30889">#30889</a>)</li>
-    <li>Report missing parentheses around <code>yield</code> and generator expressions (<a href="https://redirect.github.com/astral-sh/ruff/pull/31192">#31192</a>)</li>
-    <li>Rescan after a file event queue overflow in <code>ruff check --watch</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31373">#31373</a>)</li>
-    <li>Retain global preview mode in Ruff settings and the server (<a href="https://redirect.github.com/astral-sh/ruff/pull/30576">#30576</a>)</li>
-    <li>[<code>ruff</code>] Skip unused suppression checks when a file fails to parse (<code>RUF100</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31422">#31422</a>)</li>
-    <li>Sort parser diagnostics before merging them with lexer errors (<a href="https://redirect.github.com/astral-sh/ruff/pull/31636">#31636</a>)</li>
-    <li>[<code>fastapi</code>] Don't depend on other fixes being applied (<code>FAST002</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29678">#29678</a>)</li>
-    <li>[<code>flake8-bugbear</code>] Detect jumps in nested branches (<code>B012</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30421">#30421</a>)</li>
-    <li>[<code>flake8-bugbear</code>] Preserve non-name exception expressions in fix (<code>B014</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31587">#31587</a>)</li>
-    <li>[<code>isort</code>] Ignore trailing comma when splitting aliased imports (<code>I001</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29693">#29693</a>)</li>
-    <li>[<code>pep8-naming</code>] Allow trailing underscores in class names (<code>N801</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31130">#31130</a>)</li>
-    <li>[<code>pydoclint</code>] Stop parsing parameters at unknown NumPy and Google section headings (<code>DOC102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30148">#30148</a>)</li>
-    <li>[<code>pyflakes</code>] Report loop variables in nested branches shadowing imports (<code>F402</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30937">#30937</a>)</li>
-    <li>[<code>pylint</code>] Allow <code>global</code> statements that skip an enclosing binding (<code>PLW0602</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29832">#29832</a>)</li>
-    <li>[<code>pylint</code>] Check additional comprehension clauses (<code>PLR1736</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30320">#30320</a>)</li>
-    <li>[<code>pylint</code>] Handle chained assignments in <code>eq-without-hash</code> (<code>PLW1641</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30991">#30991</a>)</li>
-    <li>[<code>ruff</code>] Honor <code>noqa</code> suppressions for <code>needless-else</code> (<code>RUF047</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29671">#29671</a>)</li>
-    <li>[<code>ruff</code>] Avoid flagging assignments inside <code>with</code> when the <code>yield</code> is outside (<code>RUF070</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31054">#31054</a>)</li>
-    <li>[<code>pylint</code>] Flag <code>from</code> imports that resolve to the current module (<code>PLW0406</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31034">#31034</a>)</li>
-    </ul>
-    <h3>Rule changes</h3>
-    <ul>
-    <li>
-    <p>Recognize <code>frozendict.fromkeys</code> as immutable (<code>B008</code>, <code>B039</code>, <code>RUF009</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30890">#30890</a>)</p>
-    </li>
-    <li>
-    <p>[<code>fastapi</code>] Avoid false positive for <code>Depends</code> shortcut (<code>FAST003</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30570">#30570</a>)</p>
-    </li>
-    <li>
-    <p>[<code>ruff</code>] Clarify that <code>invalid-rule-code</code> also applies to rule names (<code>RUF102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30657">#30657</a>)</p>
-    </li>
-    <li>
-    <p>Improve the names of 196 lint rules (<a href="https://redirect.github.com/astral-sh/ruff/pull/30465">#30465</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30471">#30471</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30475">#30475</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30476">#30476</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30477">#30477</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30479">#30479</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30482">#30482</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30544">#30544</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30660">#30660</a>)</p>
-    <!-- raw HTML omitted -->
-    <p>| Code       | Old name                                            | New name                                                |</p>
-    </li>
-    </ul>
-    <!-- raw HTML omitted -->
-    </blockquote>
-    <p>... (truncated)</p>
-    </details>
-    <details>
-    <summary>Changelog</summary>
-    <p><em>Sourced from <a href="https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md">ruff's changelog</a>.</em></p>
-    <blockquote>
-    <h2>0.17.7</h2>
-    <p>Released on 2026-12-10.</p>
-    <h3>Preview features</h3>
-    <ul>
-    <li>Support PEP 723 inline script configuration (<a href="https://redirect.github.com/astral-sh/ruff/pull/29768">#29768</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30607">#30607</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30835">#30835</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30836">#30836</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30584">#30584</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30615">#30615</a>, <a href="https://redirect.github.com/astral-sh/ruff/pull/30609">#30609</a>)</li>
-    <li>[<code>pedantic</code>] Implement <code>empty-percent-format-cell</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31156">#31156</a>)</li>
-    <li>[<code>pycodestyle</code>] Use the <code>indent-width</code> setting in <code>E111</code> and <code>E114</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/28305">#28305</a>)</li>
-    </ul>
-    <h3>Bug fixes</h3>
-    <ul>
-    <li>Escape diagnostic messages and paths in GitHub Actions and Azure Pipelines output (<a href="https://redirect.github.com/astral-sh/ruff/pull/30831">#30831</a>)</li>
-    <li>Fix unpacking operands in Python 3.15 dict comprehensions and generators (<a href="https://redirect.github.com/astral-sh/ruff/pull/30881">#30881</a>)</li>
-    <li>[<code>flake8-pie</code>] Preserve parentheses when simplifying nested dictionary unpacking (<code>PIE804</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30629">#30629</a>)</li>
-    <li>Reject invalid unpacking when only the left operand is parenthesized (<a href="https://redirect.github.com/astral-sh/ruff/pull/30889">#30889</a>)</li>
-    <li>Report missing parentheses around <code>yield</code> and generator expressions (<a href="https://redirect.github.com/astral-sh/ruff/pull/31192">#31192</a>)</li>
-    <li>Rescan after a file event queue overflow in <code>ruff check --watch</code> (<a href="https://redirect.github.com/astral-sh/ruff/pull/31373">#31373</a>)</li>
-    <li>Retain global preview mode in Ruff settings and the server (<a href="https://redirect.github.com/astral-sh/ruff/pull/30576">#30576</a>)</li>
-    <li>[<code>ruff</code>] Skip unused suppression checks when a file fails to parse (<code>RUF100</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31422">#31422</a>)</li>
-    <li>Sort parser diagnostics before merging them with lexer errors (<a href="https://redirect.github.com/astral-sh/ruff/pull/31636">#31636</a>)</li>
-    <li>[<code>fastapi</code>] Don't depend on other fixes being applied (<code>FAST002</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29678">#29678</a>)</li>
-    <li>[<code>flake8-bugbear</code>] Detect jumps in nested branches (<code>B012</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30421">#30421</a>)</li>
-    <li>[<code>flake8-bugbear</code>] Preserve non-name exception expressions in fix (<code>B014</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31587">#31587</a>)</li>
-    <li>[<code>isort</code>] Ignore trailing comma when splitting aliased imports (<code>I001</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29693">#29693</a>)</li>
-    <li>[<code>pep8-naming</code>] Allow trailing underscores in class names (<code>N801</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31130">#31130</a>)</li>
-    <li>[<code>pydoclint</code>] Stop parsing parameters at unknown NumPy and Google section headings (<code>DOC102</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30148">#30148</a>)</li>
-    <li>[<code>pyflakes</code>] Report loop variables in nested branches shadowing imports (<code>F402</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30937">#30937</a>)</li>
-    <li>[<code>pylint</code>] Allow <code>global</code> statements that skip an enclosing binding (<code>PLW0602</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29832">#29832</a>)</li>
-    <li>[<code>pylint</code>] Check additional comprehension clauses (<code>PLR1736</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30320">#30320</a>)</li>
-    <li>[<code>pylint</code>] Handle chained assignments in <code>eq-without-hash</code> (<code>PLW1641</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/30991">#30991</a>)</li>
-    <li>[<code>ruff</code>] Honor <code>noqa</code> suppressions for <code>needless-else</code> (<code>RUF047</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/29671">#29671</a>)</li>
-    <li>[<code>ruff</code>] Avoid flagging assignments inside <code>with</code> when the <code>yield</code> is outside (<code>RUF070</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31054">#31054</a>)</li>
-    <li>[<code>pylint</code>] Flag <code>from</code> imports that resolve to the current module (<code>PLW0406</code>) (<a href="https://redirect.github.com/astral-sh/ruff/pull/31034">#3103
-
-**Changed files:**
-
-- requirements-ci.in
-- requirements-ci.txt
 
 No structured work increment delta was imported; inspect the description/files.
 
