@@ -51,9 +51,193 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-22T15:22:12\+01:00.
+GitHub metadata checked: 2026-12-22T16:45:06\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#79 · Bump @playwright/test from 1.65.1 to 1.66.1 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/79>)
+
+**In review · Pending merge · CI: in\_progress** · Head 3c791ea
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [@playwright/test](https://github.com/microsoft/playwright) from 1.65.1 to 1.66.1.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/microsoft/playwright/releases">@​playwright/test's releases</a>.</em></p>
+    <blockquote>
+    <h2>v1.66.1</h2>
+    <h3>Bug Fixes</h3>
+    <ul>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44630">#44630</a> [Bug]: WebKit on macOS: navigator.language doesn't match Accept-Language for some locales (ja-JP becomes ja)</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44707">#44707</a> feat(firefox): roll to r1587</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44796">#44796</a> feat(firefox): roll to r1588</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44837">#44837</a> feat(chromium): roll to 161.0.8219.4</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44844">#44844</a> feat(firefox): roll to r1589</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44692">#44692</a> feat(webkit): roll to r2410</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44798">#44798</a> feat(webkit): roll to r2412</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44832">#44832</a> feat(webkit): roll to r2413</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44858">#44858</a> chore: roll Docker images to recent Node.js LTS version</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44635">#44635</a> chore(firefox): remove legacy downloads and utility principal escape hatches</li>
+    <li><a href="https://redirect.github.com/microsoft/playwright/issues/44672">#44672</a> chore(firefox): turn off Remote Settings with environment variables</li>
+    </ul>
+    <h3>Browser Versions</h3>
+    <ul>
+    <li>Chromium 161.0.8219.4</li>
+    <li>Mozilla Firefox 162.0.1</li>
+    <li>WebKit 27.2</li>
+    </ul>
+    <h2>v1.66.0</h2>
+    <h2>🔁 More control over retries</h2>
+    <p><a href="https://playwright.dev/docs/api/class-testconfig#test-config-retries">testConfig.retries</a>, <a href="https://playwright.dev/docs/api/class-testproject#test-project-retries">testProject.retries</a> and the <code>retries</code> option of <a href="https://playwright.dev/docs/api/class-test#test-describe-configure">test.describe.configure()</a> now accept a list of rules that set the number of retries based on the error message. The largest matching <code>count</code> applies, and the latest failed attempt decides which rules match:</p>
+    <pre lang="js"><code>// playwright.config.ts
+    import { defineConfig } from '@playwright/test';
+    <p>export default defineConfig({
+    retries: [
+    { count: 1 },
+    { count: 3, condition: /Target crashed|worker process exited unexpectedly/ },
+    ],
+    });
+    </code></pre></p>
+    <p>New <code>'deferred'</code> value for <a href="https://playwright.dev/docs/api/class-testconfig#test-config-retry-strategy">testConfig.retryStrategy</a> queues retries after tests that have not yet run. Unlike <code>'isolated'</code>, deferred retries can run in parallel, up to the configured worker limit:</p>
+    <pre lang="js"><code>// playwright.config.ts
+    import { defineConfig } from '@playwright/test';
+    <p>export default defineConfig({
+    retries: 2,
+    retryStrategy: 'deferred',
+    });
+    </code></pre></p>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/microsoft/playwright/commit/4222ebe7f99e30789ee65f29b14ac9f29f7ff9bd"><code>4222ebe</code></a> chore: mark v1.66.1</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/1839639ab993d6bdcf1560b028a2673f5fb252f0"><code>1839639</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44672">#44672</a>): chore(firefox): turn off Remote Settings with environmen...</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/36a14eed8d9a8892fafaabf492e23dd84aa01f29"><code>36a14ee</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44635">#44635</a>): chore(firefox): remove legacy downloads and utility prin...</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/570f6652c775f63cdb15c33beab8d540df8cfcdf"><code>570f665</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44858">#44858</a>): chore: roll Docker images to recent Node.js LTS version</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/1a1d34dd205cb1e65b0435f2bfb620926550dcce"><code>1a1d34d</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44832">#44832</a>): feat(webkit): roll to r2413</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/14a57c9af669682fd281eca12325f302b8507431"><code>14a57c9</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44798">#44798</a>): feat(webkit): roll to r2412</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/8bd8fddad16a91f650819448f2996e2f200877c1"><code>8bd8fdd</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44772">#44772</a>): feat(webkit): roll to r2411</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/1d9c9017f431f8d04617b0c0152ad329390f8a18"><code>1d9c901</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44692">#44692</a>): feat(webkit): roll to r2410</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/414b8d7d06f85300807bbd899abdbbf66e018cb4"><code>414b8d7</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44844">#44844</a>): feat(firefox): roll to r1589</li>
+    <li><a href="https://github.com/microsoft/playwright/commit/010dd642c1548f9245965aa40b00fcac2ce87a3f"><code>010dd64</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44837">#44837</a>): feat(chromium): roll to 161.0.8219.4</li>
+    <li>Additional commits viewable in <a href="https://github.com/microsoft/playwright/compare/v1.65.1...v1.66.1">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@playwright/test&package-manager=npm_and_yarn&previous-version=1.65.1&new-version=1.66.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#78 · Bump actions/upload-pages-artifact from 5.0.0 to 5.0.1](<https://github.com/Ise-Tom/Babel/pull/78>)
+
+**In review · Pending merge · CI: in\_progress** · Head 41810d4
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [actions/upload-pages-artifact](https://github.com/actions/upload-pages-artifact) from 5.0.0 to 5.0.1.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/actions/upload-pages-artifact/releases">actions/upload-pages-artifact's releases</a>.</em></p>
+    <blockquote>
+    <h2>v5.0.1</h2>
+    <h1>Changelog</h1>
+    <ul>
+    <li>Fix macOS artifact comparison test <a href="https://github.com/adwitiyagoyal"><code>@​adwitiyagoyal</code></a> (<a href="https://redirect.github.com/actions/upload-pages-artifact/issues/168">#168</a>)</li>
+    <li>Bump actions/download-artifact from 4 to 8 <a href="https://github.com/dependabot"><code>@​dependabot</code></a> (<a href="https://redirect.github.com/actions/upload-pages-artifact/issues/150">#150</a>)</li>
+    <li>Bump the non-breaking-changes group across 1 directory with 3 updates <a href="https://github.com/dependabot"><code>@​dependabot</code></a> (<a href="https://redirect.github.com/actions/upload-pages-artifact/issues/148">#148</a>)</li>
+    </ul>
+    <p>See details of <a href="https://github.com/actions/upload-pages-artifact/compare/v5.0.0...v5.0.1">all code changes</a> since previous release.</p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/184611a949513b20f61dfa428290541c8711cfdf"><code>184611a</code></a> Merge pull request <a href="https://redirect.github.com/actions/upload-pages-artifact/issues/168">#168</a> from actions/retest-macos-diff</li>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/f8eee72be2a2eb009d3713908d0929fa7c85df03"><code>f8eee72</code></a> Fix macOS artifact comparison</li>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/5f327015a708106f6f1b7c9a633901af30fe80cb"><code>5f32701</code></a> Merge pull request <a href="https://redirect.github.com/actions/upload-pages-artifact/issues/150">#150</a> from actions/dependabot/github_actions/actions/downlo...</li>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/e2fffb50d1d17bf5bb68fad0e0db9c17135c02db"><code>e2fffb5</code></a> Bump actions/download-artifact from 4 to 8</li>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/98ef48e41587a300b82de4cf298aa98b57b2faae"><code>98ef48e</code></a> Merge pull request <a href="https://redirect.github.com/actions/upload-pages-artifact/issues/148">#148</a> from actions/dependabot/github_actions/non-breaking-c...</li>
+    <li><a href="https://github.com/actions/upload-pages-artifact/commit/46047082cb881ed19b8dedb0e7a95daf69e82e3b"><code>4604708</code></a> Bump the non-breaking-changes group across 1 directory with 3 updates</li>
+    <li>See full diff in <a href="https://github.com/actions/upload-pages-artifact/compare/fc324d3547104276b827a68afc52ff2a11cc49c9...184611a949513b20f61dfa428290541c8711cfdf">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=actions/upload-pages-artifact&package-manager=github_actions&previous-version=5.0.0&new-version=5.0.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- .github/workflows/dashboard-pages.yml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 ### [\#77 · Bump getrandom from 0.4.3 to 0.4.4](<https://github.com/Ise-Tom/Babel/pull/77>)
 
@@ -650,114 +834,6 @@ No structured work increment delta was imported; inspect the description/files.
     <li><a href="https://github.com/eslint/eslint/commit/730fb46b00b2ab6dc1b977b685972d8b6389950a"><code>730fb46</code></a> 10.17.0</li>
     <li><a href="https://github.com/eslint/eslint/commit/2199821eb47eca631b4cc02d6902565ca203892d"><code>2199821</code></a> Build: changelog update for 10.17.0</li>
     <li><a href="https://github.com/eslint/eslint/commit/2bfbdbfac8be9ea3a1b7d625da0aeadf22fb7010"><code>2bfbdbf</code></a> fix: upgrade <code>eslint-scope</code> to version 9.1.3 
-
-**Changed files:**
-
-- dashboard/package-lock.json
-- dashboard/package.json
-
-No structured work increment delta was imported; inspect the description/files.
-
-
-</details>
-
-### [\#70 · Bump @playwright/test from 1.65.1 to 1.66.0 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/70>)
-
-**In review · Pending merge · CI: success** · Head 4f4d66d
-
-<details>
-<summary>Description, changed files and proposed progress</summary>
-
-**PR description (untrusted text):**
-
-    Bumps [@playwright/test](https://github.com/microsoft/playwright) from 1.65.1 to 1.66.0.
-    <details>
-    <summary>Release notes</summary>
-    <p><em>Sourced from <a href="https://github.com/microsoft/playwright/releases">@​playwright/test's releases</a>.</em></p>
-    <blockquote>
-    <h2>v1.66.0</h2>
-    <h2>🔁 More control over retries</h2>
-    <p><a href="https://playwright.dev/docs/api/class-testconfig#test-config-retries">testConfig.retries</a>, <a href="https://playwright.dev/docs/api/class-testproject#test-project-retries">testProject.retries</a> and the <code>retries</code> option of <a href="https://playwright.dev/docs/api/class-test#test-describe-configure">test.describe.configure()</a> now accept a list of rules that set the number of retries based on the error message. The largest matching <code>count</code> applies, and the latest failed attempt decides which rules match:</p>
-    <pre lang="js"><code>// playwright.config.ts
-    import { defineConfig } from '@playwright/test';
-    <p>export default defineConfig({<br />
-    retries: [<br />
-    { count: 1 },<br />
-    { count: 3, condition: /Target crashed|worker process exited unexpectedly/ },<br />
-    ],<br />
-    });<br />
-    </code></pre></p>
-    <p>New <code>'deferred'</code> value for <a href="https://playwright.dev/docs/api/class-testconfig#test-config-retry-strategy">testConfig.retryStrategy</a> queues retries after tests that have not yet run. Unlike <code>'isolated'</code>, deferred retries can run in parallel, up to the configured worker limit:</p>
-    <pre lang="js"><code>// playwright.config.ts
-    import { defineConfig } from '@playwright/test';
-    <p>export default defineConfig({<br />
-    retries: 2,<br />
-    retryStrategy: 'deferred',<br />
-    });<br />
-    </code></pre></p>
-    <p>Learn more about <a href="https://playwright.dev/docs/test-retries#conditional-retries">conditional retries</a> and <a href="https://playwright.dev/docs/test-retries#retry-strategy">retry strategies</a>.</p>
-    <h2>🌐 Project-specific web servers</h2>
-    <p>New <a href="https://playwright.dev/docs/api/class-testproject#test-project-web-server">testProject.webServer</a> starts a server only when its project, or a project that depends on it, is selected. Servers configured at the top level still start for the whole run:</p>
-    <pre lang="js"><code>// playwright.config.ts
-    import { defineConfig } from '@playwright/test';
-    <p>export default defineConfig({<br />
-    projects: [<br />
-    {<br />
-    name: 'local',<br />
-    webServer: {<br />
-    command: 'npm run start',<br />
-    url: 'http://localhost:3000',<br />
-    reuseExistingServer: !process.env.CI,<br />
-    },<br />
-    use: { baseURL: 'http://localhost:3000' },<br />
-    },<br />
-    &lt;/tr&gt;&lt;/table&gt;<br />
-    </code></pre></p>
-    </blockquote>
-    <p>... (truncated)</p>
-    </details>
-    <details>
-    <summary>Commits</summary>
-    <ul>
-    <li><a href="https://github.com/microsoft/playwright/commit/3c14ce782706e0a5c474a7034e5eafbd4fe0b7a4"><code>3c14ce7</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44657">#44657</a>): feat(chromium): roll to 160.0.8195.19</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/41de39db8b6eddf5edf44b211d08af9bf179b668"><code>41de39d</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44652">#44652</a>): fix(routing): match encoded literals in URL globs</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/e50c7fa87b0df1dbf8820faf259faaaa843cb3bb"><code>e50c7fa</code></a> cherry-pick(<a href="https://redirect.github.com/microsoft/playwright/issues/44640">#44640</a>): devops: keep the Docker Node.js version in the NODE_VERS...</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/d24797a4fda55a884903b1e7881127ad62958ff0"><code>d24797a</code></a> docs: release notes for v1.66 (<a href="https://redirect.github.com/microsoft/playwright/issues/44633">#44633</a>)</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/19f4b9912045209c05df31d28834e166a1531331"><code>19f4b99</code></a> chore: mark v1.66.0</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/29b1028174c0ccb9654d2353504b0bf101b4e871"><code>29b1028</code></a> feat(firefox): roll to r1586 (<a href="https://redirect.github.com/microsoft/playwright/issues/44632">#44632</a>)</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/01d957d00167a1b8c6f43c90299e804747facca1"><code>01d957d</code></a> feat(mcp): include service worker console messages and requests (<a href="https://redirect.github.com/microsoft/playwright/issues/44622">#44622</a>)</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/773a9ad4fd58eb3ff211882dc90365619cc7ea6b"><code>773a9ad</code></a> fix(html-reporter): preserve attachment links on repeated steps (<a href="https://redirect.github.com/microsoft/playwright/issues/44616">#44616</a>)</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/623c32759321970077838b966d5a0cd35343dbd1"><code>623c327</code></a> fix(dashboard): release held keys when interaction ends (<a href="https://redirect.github.com/microsoft/playwright/issues/44555">#44555</a>)</li>
-    <li><a href="https://github.com/microsoft/playwright/commit/dae625a2c20dceffb02c87c720de416fae04b8b8"><code>dae625a</code></a> fix(console): send service worker messages to page listeners (<a href="https://redirect.github.com/microsoft/playwright/issues/44624">#44624</a>)</li>
-    <li>Additional commits viewable in <a href="https://github.com/microsoft/playwright/compare/v1.65.1...v1.66.0">compare view</a></li>
-    </ul>
-    </details>
-    <br />
-    
-    
-    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=@playwright/test&package-manager=npm_and_yarn&previous-version=1.65.1&new-version=1.66.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
-    
-    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
-    
-    [//]: # (dependabot-automerge-start)
-    [//]: # (dependabot-automerge-end)
-    
-    ---
-    
-    <details>
-    <summary>Dependabot commands and options</summary>
-    <br />
-    
-    You can trigger Dependabot actions by commenting on this PR:
-    - `@dependabot rebase` will rebase this PR
-    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
-    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
-    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
-    
-    
-    </details>
 
 **Changed files:**
 
