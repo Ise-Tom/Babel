@@ -51,9 +51,200 @@ No requirements are waiting for an owner decision.
 
 Main-branch totals above exclude these proposals. CI success does not merge a PR or accept a requirement. Validation below is author-recorded until reviewed.
 
-GitHub metadata checked: 2026-12-29T16:16:00\+01:00.
+GitHub metadata checked: 2026-12-29T16:44:58\+01:00.
 
 **Current main CI: success.** A failed build is shown here; it does not qualify a public deployment or product release.
+
+### [\#83 · Bump tokio from 1.54.1 to 1.55.0](<https://github.com/Ise-Tom/Babel/pull/83>)
+
+**In review · Pending merge · CI: in\_progress** · Head 84b73de
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [tokio](https://github.com/tokio-rs/tokio) from 1.54.1 to 1.55.0.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/tokio-rs/tokio/releases">tokio's releases</a>.</em></p>
+    <blockquote>
+    <h2>Tokio v1.55.0</h2>
+    <h1>1.55.0 (December 20th, 2026)</h1>
+    <p>The 1.55.0 release includes all changes up to 1.54.2.</p>
+    <p>The <code>full</code> feature no longer enables <code>parking_lot</code>. To keep using <code>parking_lot</code>,
+    enable it explicitly. The update to <code>parking_lot</code> 0.13 raises the MSRV to 1.95
+    when this feature is enabled. (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8745">#8745</a>)</p>
+    <h3>Added</h3>
+    <ul>
+    <li>macros: support <code>#[cfg(...)]</code> on <code>select!</code> branches (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8374">#8374</a>)</li>
+    <li>net: add <code>TcpListener::take_error</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8730">#8730</a>)</li>
+    <li>net: add <code>unix::Permissions</code> and <code>unix::mode_t</code>, and support <code>UnixSocket::set_permissions</code> on Linux and Android (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8381">#8381</a>)</li>
+    <li>sync: add <code>RwLock::blocking_read_owned</code> and <code>RwLock::blocking_write_owned</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8684">#8684</a>)</li>
+    <li>sync: add <code>SetOnce::get_mut</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8686">#8686</a>)</li>
+    <li>time: add <code>Interval::deadline</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8732">#8732</a>)</li>
+    <li>wasm: support the <code>net</code> feature on Emscripten (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8438">#8438</a>)</li>
+    <li>wasm: support the <code>wasm32-wasip3</code> target (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8818">#8818</a>, <a href="https://redirect.github.com/tokio-rs/tokio/issues/8820">#8820</a>)</li>
+    </ul>
+    <h3>Changed</h3>
+    <ul>
+    <li>fs: use <code>std::fs::exists</code> in <code>try_exists</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8651">#8651</a>)</li>
+    <li>io: deprecate <code>tokio::io::simplex</code> in favor of <code>tokio_util::io::simplex::new</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8652">#8652</a>)</li>
+    <li>io: only validate newly appended bytes in <code>read_line</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8717">#8717</a>)</li>
+    <li>net: use <code>windows-bindgen</code> instead of <code>windows-sys</code> for Windows API bindings (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8850">#8850</a>)</li>
+    <li>runtime: coalesce driver wakeups on the <code>current_thread</code> runtime (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8767">#8767</a>)</li>
+    <li>runtime: type-erase auto-boxed futures in debug builds (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8439">#8439</a>)</li>
+    <li>sync: avoid reading <code>max_capacity</code> when reserving a single mpsc permit (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8871">#8871</a>)</li>
+    <li>sync: use <code>Notify</code> instead of a watch channel in <code>Barrier</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8858">#8858</a>)</li>
+    <li>time: reuse the timer across <code>Interval</code> ticks (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8761">#8761</a>)</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+    <li>fs: wait for in-flight operations in <code>File::metadata</code> and <code>File::set_permissions</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8751">#8751</a>, <a href="https://redirect.github.com/tokio-rs/tokio/issues/8768">#8768</a>)</li>
+    <li>fs: wait for in-flight operations before reporting a saved write error (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8642">#8642</a>)</li>
+    <li>io: drop replaced wakers outside the I/O driver locks (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8706">#8706</a>)</li>
+    <li>io: flush pending writes on shutdown of <code>Stdout</code> and <code>Stderr</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8930">#8930</a>)</li>
+    <li>io: keep readiness after a short read on a pipe (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8593">#8593</a>)</li>
+    <li>io: keep readiness after large reads and writes capped by the OS (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8924">#8924</a>, <a href="https://redirect.github.com/tokio-rs/tokio/issues/8931">#8931</a>)</li>
+    <li>io: reset <code>BufWriter</code> seek state after a flush or pre-seek error (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8835">#8835</a>)</li>
+    <li>macros: suppress <code>clippy::redundant_pub_crate</code> in <code>select!</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8712">#8712</a>)</li>
+    <li>net: close the pipe when <code>pipe::Sender</code> is shut down (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8907">#8907</a>)</li>
+    <li>net: report vectored write support on Windows named pipes (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8826">#8826</a>)</li>
+    <li>net: return <code>Unsupported</code> instead of root credentials from <code>peer_cred</code> on ESP-IDF, Fuchsia, Hurd, NuttX, and Vita (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8111">#8111</a>)</li>
+    <li>process: close <code>ChildStdin</code> on shutdown (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8619">#8619</a>)</li>
+    <li>process: reap children if setup fails after spawning the process (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8359">#8359</a>)</li>
+    <li>process: reap children that exit just before they are added to the orphan queue (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8750">#8750</a>)</li>
+    <li>runtime: catch panics from deferred wakers on both runtimes (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8932">#8932</a>)</li>
+    <li>runtime: deliver deferred wakes when <code>block_on</code> returns or unwinds on <code>current_thread</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8926">#8926</a>, <a href="https://redirect.github.com/tokio-rs/tokio/issues/8932">#8932</a>)</li>
+    </ul>
+    <!-- raw HTML omitted -->
+    </blockquote>
+    <p>... (truncated)</p>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/5fb19a83dcd29e63fbd1c185c3a478607b67bd67"><code>5fb19a8</code></a> chore: prepare Tokio v1.55.0 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8938">#8938</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/cd3089e91e79332cf1764a5eed8aada9354dce42"><code>cd3089e</code></a> io: deprecate simplex in favor of tokio-util (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8652">#8652</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/11ba995b098fd18cc9e0995ac31514a08c8bc63f"><code>11ba995</code></a> ci: test Quinn against the local Tokio checkout (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8937">#8937</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/2754012aafd0b9c884a2be84f4d579e32abcd161"><code>2754012</code></a> net: close the pipe when pipe::Sender is shut down (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8907">#8907</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/6923ca27ff23e60487150e18d574bae99fe7dd1e"><code>6923ca2</code></a> rt: rename <code>task_id</code> to <code>owner_id</code> in <code>remove</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8783">#8783</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/664b1d866772c69aa8358a0fe9059919c70bbf22"><code>664b1d8</code></a> net: document that <code>connect</code>/<code>accept</code> does not enable <code>TCP_NODELAY</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8746">#8746</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/9157d83a31e67fdb792baea1a90f75ec85cfb703"><code>9157d83</code></a> macros: list select!, join!, and try_join! under the macros feature (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8822">#8822</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/05cf4fcd1994c60bb983bdf2e503a56b34ce9ac6"><code>05cf4fc</code></a> rt: document worker thread build errors (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8776">#8776</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/df1936e4a260e20f53e0fec90904e1f96f417e9c"><code>df1936e</code></a> ci: save rust-cache only on push builds (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8919">#8919</a>)</li>
+    <li><a href="https://github.com/tokio-rs/tokio/commit/de7d09452562e16aa33ee7f7b161721715a88a5f"><code>de7d094</code></a> docs: document uncancellable blocking-pool I/O in stdio, DNS, and process (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8">#8</a>...</li>
+    <li>Additional commits viewable in <a href="https://github.com/tokio-rs/tokio/compare/tokio-1.54.1...tokio-1.55.0">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=tokio&package-manager=cargo&previous-version=1.54.1&new-version=1.55.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- Cargo.lock
+- native/babel-store-driver-lab/Cargo.toml
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
+
+### [\#82 · Bump globals from 17.14.0 to 17.15.1 in /dashboard](<https://github.com/Ise-Tom/Babel/pull/82>)
+
+**In review · Pending merge · CI: in\_progress** · Head 35a6b7f
+
+<details>
+<summary>Description, changed files and proposed progress</summary>
+
+**PR description (untrusted text):**
+
+    Bumps [globals](https://github.com/sindresorhus/globals) from 17.14.0 to 17.15.1.
+    <details>
+    <summary>Release notes</summary>
+    <p><em>Sourced from <a href="https://github.com/sindresorhus/globals/releases">globals's releases</a>.</em></p>
+    <blockquote>
+    <h2>v17.15.1</h2>
+    <ul>
+    <li>Fix the build. Last update did not include generated files.</li>
+    </ul>
+    <h2>v17.15.0</h2>
+    <ul>
+    <li>Update globals (2026-12-01) (<a href="https://redirect.github.com/sindresorhus/globals/issues/356">#356</a>)  5fd6e39</li>
+    </ul>
+    <hr />
+    <p><a href="https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.0">https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.0</a></p>
+    </blockquote>
+    </details>
+    <details>
+    <summary>Commits</summary>
+    <ul>
+    <li><a href="https://github.com/sindresorhus/globals/commit/b681e5e254b844b5080aed30e74a7d2c57be03bc"><code>b681e5e</code></a> 17.15.1</li>
+    <li><a href="https://github.com/sindresorhus/globals/commit/a6fa94e1b56fdb6b9e5cfd28f82087cbf9c107c5"><code>a6fa94e</code></a> 17.15.0</li>
+    <li><a href="https://github.com/sindresorhus/globals/commit/5fd6e39dcc4ff3236d51adfc0342d565f4d67895"><code>5fd6e39</code></a> Update globals (2026-12-01) (<a href="https://redirect.github.com/sindresorhus/globals/issues/356">#356</a>)</li>
+    <li>See full diff in <a href="https://github.com/sindresorhus/globals/compare/v17.14.0...v17.15.1">compare view</a></li>
+    </ul>
+    </details>
+    <br />
+    
+    
+    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=globals&package-manager=npm_and_yarn&previous-version=17.14.0&new-version=17.15.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
+    
+    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
+    
+    [//]: # (dependabot-automerge-start)
+    [//]: # (dependabot-automerge-end)
+    
+    ---
+    
+    <details>
+    <summary>Dependabot commands and options</summary>
+    <br />
+    
+    You can trigger Dependabot actions by commenting on this PR:
+    - `@dependabot rebase` will rebase this PR
+    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
+    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
+    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
+    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
+    
+    
+    </details>
+
+**Changed files:**
+
+- dashboard/package-lock.json
+- dashboard/package.json
+
+No structured work increment delta was imported; inspect the description/files.
+
+
+</details>
 
 ### [\#81 · Bump ruff from 0.17.5 to 0.17.8](<https://github.com/Ise-Tom/Babel/pull/81>)
 
@@ -698,97 +889,6 @@ No structured work increment delta was imported; inspect the description/files.
 
 - Cargo.lock
 - native/babel-tls-lab/Cargo.toml
-
-No structured work increment delta was imported; inspect the description/files.
-
-
-</details>
-
-### [\#75 · Bump tokio from 1.54.1 to 1.54.2](<https://github.com/Ise-Tom/Babel/pull/75>)
-
-**In review · Pending merge · CI: success** · Head 044e98a
-
-<details>
-<summary>Description, changed files and proposed progress</summary>
-
-**PR description (untrusted text):**
-
-    Bumps [tokio](https://github.com/tokio-rs/tokio) from 1.54.1 to 1.54.2.
-    <details>
-    <summary>Release notes</summary>
-    <p><em>Sourced from <a href="https://github.com/tokio-rs/tokio/releases">tokio's releases</a>.</em></p>
-    <blockquote>
-    <h2>Tokio v1.54.2</h2>
-    <h1>1.54.2 (December 11th, 2026)</h1>
-    <h3>Fixed</h3>
-    <ul>
-    <li>rt: abort if dropping a caught panic payload panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8869">#8869</a>)</li>
-    <li>rt: handle panicking join wakers in task harness (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>)</li>
-    <li>rt: handle panicking <code>LocalSet</code> waker in <code>wake_by_val</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>)</li>
-    <li>rt: keep <code>current_thread</code> driver when a waker panics during park (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>)</li>
-    <li>rt: keep <code>JOIN_WAKER</code> consistent when replacing waker panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>)</li>
-    </ul>
-    <h3>Fixed (unstable)</h3>
-    <ul>
-    <li>io: release cancelled <code>io_uring</code> resources outside the ring lock (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8785">#8785</a>)</li>
-    <li>rt: fix <code>io_uring</code> shutdown errors (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8634">#8634</a>)</li>
-    </ul>
-    <p><a href="https://redirect.github.com/tokio-rs/tokio/issues/8634">#8634</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8634">tokio-rs/tokio#8634</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8785">#8785</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8785">tokio-rs/tokio#8785</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8867">tokio-rs/tokio#8867</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8868">tokio-rs/tokio#8868</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8869">#8869</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8869">tokio-rs/tokio#8869</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8870">tokio-rs/tokio#8870</a>
-    <a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>: <a href="https://redirect.github.com/tokio-rs/tokio/pull/8880">tokio-rs/tokio#8880</a></p>
-    </blockquote>
-    </details>
-    <details>
-    <summary>Commits</summary>
-    <ul>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/6eb667dfcfb290b906e40949bb2eccf27a6212fc"><code>6eb667d</code></a> chore: prepare Tokio v1.54.2 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8904">#8904</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/3236e2d32516fafcd08853c10db0d78b9ebc6d69"><code>3236e2d</code></a> Merge 'tokio-1.53.4' into 'tokio-1.54.x' (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8903">#8903</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/4184a654c19d0abd5e8a6ba5c8f1c4820b5acdb9"><code>4184a65</code></a> chore: prepare Tokio v1.53.4 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8902">#8902</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/8431ca2e312bc43544928059c1c1f032fa5e8e5e"><code>8431ca2</code></a> Merge 'tokio-1.51.7' into 'tokio-1.53.x' (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8901">#8901</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/f285e0215ffe334fe135fdfa0ed757a364de9ba6"><code>f285e02</code></a> chore: prepare Tokio v1.51.7 (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8900">#8900</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/9d7d6cc42b1a70fc716d70f01670eee579245a5c"><code>9d7d6cc</code></a> ci: update serde_json in Cargo.lock (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8906">#8906</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/d4bd70649617552125439d94ed04304624f75d78"><code>d4bd706</code></a> rt: keep current_thread driver when a waker panics during park (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8880">#8880</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/65c329b2eee0eb62dec4754749f0f9cf30e5874b"><code>65c329b</code></a> rt: handle panicking <code>LocalSet</code> waker in <code>wake_by_val</code> (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8870">#8870</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/9350ba3213cdb066b88c9327cd116da84c4f761e"><code>9350ba3</code></a> rt: handle panicking join wakers in task harness (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8867">#8867</a>)</li>
-    <li><a href="https://github.com/tokio-rs/tokio/commit/82e70af0bf9c6cf5012461e9ac0dfcba179435d9"><code>82e70af</code></a> rt: keep JOIN_WAKER consistent when replacing waker panics (<a href="https://redirect.github.com/tokio-rs/tokio/issues/8868">#8868</a>)</li>
-    <li>Additional commits viewable in <a href="https://github.com/tokio-rs/tokio/compare/tokio-1.54.1...tokio-1.54.2">compare view</a></li>
-    </ul>
-    </details>
-    <br />
-    
-    
-    [![Dependabot compatibility score](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=tokio&package-manager=cargo&previous-version=1.54.1&new-version=1.54.2)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)
-    
-    Dependabot will resolve any conflicts with this PR as long as you don't alter it yourself. You can also trigger a rebase manually by commenting `@dependabot rebase`.
-    
-    [//]: # (dependabot-automerge-start)
-    [//]: # (dependabot-automerge-end)
-    
-    ---
-    
-    <details>
-    <summary>Dependabot commands and options</summary>
-    <br />
-    
-    You can trigger Dependabot actions by commenting on this PR:
-    - `@dependabot rebase` will rebase this PR
-    - `@dependabot recreate` will recreate this PR, overwriting any edits that have been made to it
-    - `@dependabot show <dependency name> ignore conditions` will show all of the ignore conditions of the specified dependency
-    - `@dependabot ignore this major version` will close this PR and stop Dependabot creating any more for this major version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this minor version` will close this PR and stop Dependabot creating any more for this minor version (unless you reopen the PR or upgrade to it yourself)
-    - `@dependabot ignore this dependency` will close this PR and stop Dependabot creating any more for this dependency (unless you reopen the PR or upgrade to it yourself)
-    
-    
-    </details>
-
-**Changed files:**
-
-- Cargo.lock
-- native/babel-store-driver-lab/Cargo.toml
 
 No structured work increment delta was imported; inspect the description/files.
 
